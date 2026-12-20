@@ -27,10 +27,9 @@ jobs:
       - run: npx vitest run
       - name: Build
         env:
-          # Public values (the anon key is designed to be public; data is protected by RLS).
-          # Set them under Settings → Secrets and variables → Actions → Variables.
-          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
-          VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+          # Public values: the anon key is meant to ship in the browser; every user table is protected by RLS.
+          VITE_SUPABASE_URL: https://mozaiggagdwajeetepjv.supabase.co
+          VITE_SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1vemFpZ2dhZ2R3YWplZXRlcGp2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc3OTY0NjEsImV4cCI6MjExMzM3MjQ2MX0.k-t-N6qRBH2jsTx3S1TPw98nZdlUYMdfYh5PFyDR2GY
           BASE_PATH: /${{ github.event.repository.name }}/
         run: npm run build
       # SPA fallback: GitHub Pages serves 404.html for unknown paths such as /amirnet-pro/vocab
