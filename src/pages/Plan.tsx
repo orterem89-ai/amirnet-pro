@@ -4,6 +4,7 @@ import { useContent } from '../lib/content';
 import { loadSnapshot } from '../lib/snapshot';
 import { useAsync } from '../lib/hooks';
 import { updateProfile } from '../lib/api';
+import { appUrl } from '../lib/supabase';
 import { DEFAULT_SPLIT, weeklyGoals } from '../lib/planner';
 import { Bar, ErrorBox, fmtMinutes, PageHead, pct, Spinner } from '../components/ui';
 import { TaskRow } from './Dashboard';
@@ -25,7 +26,7 @@ function downloadReminder(time: string, minutes: number, days: number[]) {
   const ics = [
     'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//AMIRNET PRO//HE', 'BEGIN:VEVENT', `UID:amirnet-pro-daily-${Date.now()}@amirnet.pro`,
     `DTSTAMP:${fmt(new Date())}`, `DTSTART:${fmt(start)}`, `DTEND:${fmt(end)}`, `RRULE:FREQ=WEEKLY;BYDAY=${byday}`,
-    'SUMMARY:AMIRNET PRO – זמן ללמוד אנגלית', `DESCRIPTION:התוכנית היומית שלך מחכה: ${window.location.origin}`, `URL:${window.location.origin}`,
+    'SUMMARY:AMIRNET PRO – זמן ללמוד אנגלית', `DESCRIPTION:התוכנית היומית שלך מחכה: ${appUrl()}`, `URL:${appUrl()}`,
     'BEGIN:VALARM', 'TRIGGER:PT0M', 'ACTION:DISPLAY', 'DESCRIPTION:זמן ללמוד', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR',
   ].join('\r\n');
   const a = document.createElement('a');

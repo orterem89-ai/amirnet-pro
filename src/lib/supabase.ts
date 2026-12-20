@@ -10,3 +10,6 @@ export const supabase = createClient(url ?? 'http://localhost:54321', key ?? 'mi
 });
 
 export const googleEnabled = import.meta.env.VITE_ENABLE_GOOGLE === 'true';
+
+/** Absolute URL of the app (origin + deploy base path, no trailing slash), for email links and reminders. */
+export const appUrl = (path = '') => `${window.location.origin}${import.meta.env.BASE_URL.replace(/\/$/, '')}${path}`;
