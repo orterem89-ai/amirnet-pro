@@ -1,0 +1,145 @@
+# Level 1 — Intermediate (part A)
+# word | pos | hebrew | example | example_he | synonyms | collocations | topic | freq
+ability | n | יכולת | She has the ability to learn languages quickly. | יש לה יכולת ללמוד שפות במהירות. | skill, capacity | the ability to; natural ability | general | 1
+able | adj | מסוגל | He was able to finish the work on time. | הוא היה מסוגל לסיים את העבודה בזמן. | capable | be able to | general | 1
+abroad | adv | בחו"ל | Many students spend a year studying abroad. | סטודנטים רבים מבלים שנה בלימודים בחו"ל. | overseas | travel abroad; study abroad | society | 2
+absent | adj | נעדר, חסר | Three students were absent from class today. | שלושה תלמידים נעדרו מהשיעור היום. | missing, away | absent from | education | 2
+accept | v | לקבל, להסכים | She decided to accept the job offer. | היא החליטה לקבל את הצעת העבודה. | agree to, take | accept an offer; accept responsibility | general | 1
+accident | n | תאונה; מקרה | Nobody was hurt in the accident. | איש לא נפגע בתאונה. | crash, collision | by accident; car accident | general | 1
+achieve | v | להשיג, להגיע ל | He worked hard to achieve his goals. | הוא עבד קשה כדי להשיג את מטרותיו. | accomplish, reach | achieve a goal; achieve success | general | 1
+active | adj | פעיל | My grandmother is still very active. | סבתא שלי עדיין פעילה מאוד. | energetic, busy | physically active; active role | health | 1
+actually | adv | למעשה, בעצם | The test was actually easier than I expected. | המבחן היה למעשה קל יותר ממה שציפיתי. | in fact, really | | general | 1
+add | v | להוסיף | Please add your name to the list. | אנא הוסף את שמך לרשימה. | include, attach | add to; add up | general | 1
+advantage | n | יתרון | Speaking two languages is a great advantage. | דיבור בשתי שפות הוא יתרון גדול. | benefit, plus | take advantage of; a big advantage | general | 1
+advice | n | עצה | My teacher gave me good advice about the exam. | המורה שלי נתן לי עצה טובה לגבי המבחן. | guidance, recommendation | give advice; ask for advice | general | 1
+afford | v | להרשות לעצמו (כלכלית) | We cannot afford a new car this year. | איננו יכולים להרשות לעצמנו מכונית חדשה השנה. | manage, pay for | can afford; afford to | economics | 2
+agree | v | להסכים | I agree with you about the plan. | אני מסכים איתך לגבי התוכנית. | accept, consent | agree with; agree to | general | 1
+aim | n | מטרה | The aim of the course is to improve writing skills. | מטרת הקורס היא לשפר מיומנויות כתיבה. | goal, purpose | main aim; with the aim of | general | 1
+allow | v | להתיר, לאפשר | Phones are not allowed during the exam. | טלפונים אינם מותרים במהלך המבחן. | permit, let | allow someone to; be allowed to | general | 1
+almost | adv | כמעט | It is almost time to leave. | כמעט הגיע הזמן לצאת. | nearly | almost all; almost never | general | 1
+alone | adj | לבד | She lives alone in a small flat. | היא גרה לבד בדירה קטנה. | by oneself, solitary | live alone; leave alone | general | 1
+amount | n | כמות | A large amount of water is wasted every day. | כמות גדולה של מים מתבזבזת בכל יום. | quantity, sum | a large amount of; the amount of | general | 1
+ancient | adj | עתיק | They visited the ruins of an ancient city. | הם ביקרו בהריסות של עיר עתיקה. | old, very old | ancient history; ancient times | history | 2
+announce | v | להודיע, להכריז | The company will announce the results tomorrow. | החברה תודיע על התוצאות מחר. | declare, state | announce a decision; officially announce | general | 2
+annual | adj | שנתי | The annual meeting takes place in June. | הישיבה השנתית מתקיימת ביוני. | yearly | annual report; annual income | economics | 2
+anxious | adj | חרד, מודאג | He felt anxious before the interview. | הוא הרגיש חרד לפני הראיון. | worried, nervous | anxious about; anxious to | psychology | 2
+apparent | adj | נראה לעין, ברור | It soon became apparent that he was lying. | עד מהרה התברר שהוא משקר. | clear, obvious | become apparent; for no apparent reason | academic | 2
+appear | v | להופיע; להיראות | A strange light appeared in the sky. | אור מוזר הופיע בשמיים. | seem, emerge | appear to be; suddenly appear | general | 1
+apply | v | להגיש מועמדות; ליישם | She applied for a job at the hospital. | היא הגישה מועמדות לעבודה בבית החולים. | request, use | apply for; apply to | general | 1
+approach | n | גישה | We need a new approach to this problem. | אנו זקוקים לגישה חדשה לבעיה הזו. | method, way | a new approach; approach to | academic | 1
+area | n | אזור; תחום | This area of the city is very quiet. | האזור הזה של העיר שקט מאוד. | region, field | rural area; area of study | general | 1
+argue | v | להתווכח; לטעון | Some scientists argue that the theory is wrong. | חלק מהמדענים טוענים שהתיאוריה שגויה. | claim, debate | argue that; argue with | academic | 1
+arrange | v | לארגן, לסדר | We arranged a meeting for next week. | ארגנו פגישה לשבוע הבא. | organize, plan | arrange a meeting; arrange for | general | 2
+arrive | v | להגיע | The train arrived ten minutes late. | הרכבת הגיעה באיחור של עשר דקות. | come, reach | arrive at; arrive in | general | 1
+article | n | מאמר | I read an interesting article about the brain. | קראתי מאמר מעניין על המוח. | report, paper | newspaper article; write an article | academic | 1
+attempt | n | ניסיון | He passed the test on his second attempt. | הוא עבר את המבחן בניסיון השני. | try, effort | make an attempt; in an attempt to | general | 1
+attend | v | להשתתף, לנכוח | All students must attend the lecture. | כל הסטודנטים חייבים להשתתף בהרצאה. | be present at, go to | attend a meeting; attend school | education | 1
+attention | n | תשומת לב, קשב | Please pay attention to the instructions. | אנא שימו לב להוראות. | focus, concentration | pay attention to; attract attention | general | 1
+attitude | n | גישה, יחס | She has a very positive attitude toward work. | יש לה גישה חיובית מאוד לעבודה. | approach, outlook | positive attitude; attitude toward | psychology | 1
+attract | v | למשוך | The festival attracts thousands of visitors. | הפסטיבל מושך אלפי מבקרים. | draw, appeal to | attract attention; attract visitors | general | 1
+available | adj | זמין | The book is available in the library. | הספר זמין בספרייה. | accessible, obtainable | readily available; available to | general | 1
+average | adj | ממוצע | The average age of the students is twenty-two. | הגיל הממוצע של הסטודנטים הוא עשרים ושתיים. | typical, mean | on average; average income | academic | 1
+avoid | v | להימנע מ | Try to avoid eating late at night. | נסה להימנע מאכילה בשעות הלילה המאוחרות. | prevent, keep away from | avoid doing; avoid mistakes | general | 1
+aware | adj | מודע | Are you aware of the risks? | האם אתה מודע לסיכונים? | conscious, informed | aware of; become aware | general | 1
+basic | adj | בסיסי | Everyone should know basic first aid. | כל אחד צריך לדעת עזרה ראשונה בסיסית. | fundamental, essential | basic needs; basic skills | general | 1
+behaviour | n | התנהגות | The teacher praised the children's behaviour. | המורה שיבח את התנהגות הילדים. | conduct, actions | human behaviour; change behaviour | psychology | 1
+belief | n | אמונה | It is a common belief that carrots help eyesight. | זו אמונה רווחת שגזר עוזר לראייה. | opinion, view | popular belief; religious belief | society | 1
+benefit | n | תועלת, יתרון | Regular exercise has many health benefits. | לפעילות גופנית סדירה יתרונות בריאותיים רבים. | advantage, gain | benefit from; for the benefit of | health | 1
+blame | v | להאשים | Don't blame others for your mistakes. | אל תאשים אחרים בטעויות שלך. | accuse, hold responsible | blame someone for; be to blame | general | 2
+border | n | גבול | They crossed the border into Jordan. | הם חצו את הגבול לירדן. | boundary, frontier | cross the border; border between | society | 2
+borrow | v | לשאול (להשאיל מ) | Can I borrow your pen for a minute? | אפשר לשאול את העט שלך לרגע? | take temporarily | borrow from; borrow money | general | 1
+brief | adj | קצר | The manager gave a brief explanation. | המנהל נתן הסבר קצר. | short, concise | brief summary; in brief | general | 2
+budget | n | תקציב | The project went over budget. | הפרויקט חרג מהתקציב. | funds, allowance | tight budget; on a budget | economics | 2
+burn | v | לשרוף; לבעור | The fire burned for two days. | האש בערה במשך יומיים. | blaze, set fire to | burn down; burn calories | general | 1
+calculate | v | לחשב | Can you calculate the total cost? | האם תוכל לחשב את העלות הכוללת? | compute, work out | calculate the cost; carefully calculate | academic | 2
+career | n | קריירה | She began her career as a nurse. | היא החלה את הקריירה שלה כאחות. | profession, occupation | career choice; pursue a career | society | 1
+careful | adj | זהיר, קפדני | Be careful when you cross the road. | היזהר כשאתה חוצה את הכביש. | cautious, attentive | be careful with; careful planning | general | 1
+cause | n | סיבה, גורם | Smoking is a major cause of disease. | עישון הוא גורם עיקרי למחלות. | reason, source | main cause; cause of | academic | 1
+celebrate | v | לחגוג | We celebrated her birthday at a restaurant. | חגגנו את יום הולדתה במסעדה. | mark, honour | celebrate a birthday; celebrate success | culture | 2
+century | n | מאה (שנים) | The house was built in the nineteenth century. | הבית נבנה במאה התשע-עשרה. | hundred years | twenty-first century; for centuries | history | 1
+certain | adj | בטוח; מסוים | I am certain that she will come. | אני בטוח שהיא תבוא. | sure, definite | for certain; a certain amount | general | 1
+challenge | n | אתגר | Climate change is a serious challenge. | שינוי האקלים הוא אתגר רציני. | difficulty, test | face a challenge; meet a challenge | general | 1
+character | n | אופי; דמות | The main character in the novel is a doctor. | הדמות הראשית ברומן היא רופא. | personality, figure | main character; strong character | culture | 1
+charge | v | לגבות (תשלום) | The museum does not charge for entry. | המוזיאון אינו גובה תשלום על הכניסה. | bill, ask for payment | charge a fee; free of charge | economics | 2
+choice | n | בחירה, ברירה | We had no choice but to wait. | לא הייתה לנו ברירה אלא לחכות. | option, selection | make a choice; have no choice | general | 1
+citizen | n | אזרח | Every citizen has the right to vote. | לכל אזרח יש זכות להצביע. | resident, national | ordinary citizen; senior citizen | society | 2
+claim | v | לטעון | He claims that he saw a ghost. | הוא טוען שראה רוח רפאים. | assert, state | claim that; claim responsibility | academic | 1
+climate | n | אקלים | The climate here is hot and dry. | האקלים כאן חם ויבש. | weather conditions | climate change; mild climate | environment | 1
+collect | v | לאסוף | She has collected old coins for years. | היא אוספת מטבעות ישנים כבר שנים. | gather, accumulate | collect data; collect money | general | 1
+comfortable | adj | נוח | This chair is very comfortable. | הכיסא הזה נוח מאוד. | cosy, relaxed | feel comfortable; comfortable with | general | 1
+common | adj | נפוץ; משותף | It is a common mistake among students. | זו טעות נפוצה בקרב תלמידים. | frequent, usual | in common; common sense | general | 1
+community | n | קהילה | The local community built a new playground. | הקהילה המקומית בנתה מגרש משחקים חדש. | society, neighbourhood | local community; community centre | society | 1
+compare | v | להשוות | Compare your answers with your partner's. | השווה את התשובות שלך לתשובות של בן הזוג שלך. | contrast, match | compare with; compared to | academic | 1
+compete | v | להתחרות | Ten teams will compete in the final. | עשר קבוצות יתחרו בגמר. | contend, rival | compete with; compete for | general | 2
+complain | v | להתלונן | Customers complained about the slow service. | לקוחות התלוננו על השירות האיטי. | protest, object | complain about; complain to | general | 1
+complete | v | להשלים | You must complete the form before Friday. | עליך להשלים את הטופס לפני יום שישי. | finish, fill in | complete a task; complete a course | general | 1
+concern | n | דאגה; עניין | There is growing concern about air pollution. | יש דאגה גוברת בנוגע לזיהום האוויר. | worry, anxiety | cause for concern; express concern | general | 1
+condition | n | מצב; תנאי | The old house is in poor condition. | הבית הישן נמצא במצב גרוע. | state, requirement | in good condition; on condition that | general | 1
+confident | adj | בטוח בעצמו | She felt confident before the exam. | היא הרגישה בטוחה בעצמה לפני המבחן. | self-assured, sure | confident about; feel confident | psychology | 1
+connect | v | לחבר, לקשר | The bridge connects the two towns. | הגשר מחבר בין שתי העיירות. | link, join | connect to; connect with | general | 1
+consider | v | לשקול; להחשיב | We are considering moving to the north. | אנחנו שוקלים לעבור לצפון. | think about, regard | consider doing; consider carefully | general | 1
+contain | v | להכיל | This drink contains a lot of sugar. | המשקה הזה מכיל הרבה סוכר. | include, hold | contain information; contain sugar | general | 1
+continue | v | להמשיך | Prices continued to rise last year. | המחירים המשיכו לעלות בשנה שעברה. | carry on, go on | continue to; continue with | general | 1
+control | v | לשלוט | The pilot lost control of the plane. | הטייס איבד שליטה על המטוס. | manage, direct | under control; lose control | general | 1
+convince | v | לשכנע | She convinced me to join the team. | היא שכנעה אותי להצטרף לקבוצה. | persuade | convince someone to; fully convinced | general | 2
+correct | adj | נכון, מדויק | Please choose the correct answer below. | אנא בחר את התשובה הנכונה למטה. | right, accurate | correct answer; perfectly correct | general | 1
+cost | n | עלות | The cost of living has increased. | יוקר המחיה עלה. | price, expense | cost of living; at low cost | economics | 1
+crowded | adj | צפוף, הומה | The beach was very crowded on Saturday. | החוף היה צפוף מאוד ביום שבת. | packed, full | crowded with; crowded city | general | 2
+culture | n | תרבות | He is interested in Japanese culture. | הוא מתעניין בתרבות היפנית. | civilization, customs | popular culture; local culture | culture | 1
+cure | n | תרופה, ריפוי | Scientists are searching for a cure for cancer. | מדענים מחפשים תרופה לסרטן. | remedy, treatment | cure for; find a cure | health | 2
+custom | n | מנהג | It is a local custom to give gifts at weddings. | זה מנהג מקומי לתת מתנות בחתונות. | tradition, practice | local custom; ancient custom | culture | 2
+damage | n | נזק | The storm caused serious damage to the roof. | הסופה גרמה נזק חמור לגג. | harm, destruction | cause damage; serious damage | general | 1
+danger | n | סכנה | The animals are in danger of extinction. | בעלי החיים נמצאים בסכנת הכחדה. | risk, threat | in danger; danger of | general | 1
+data | n | נתונים | The researchers collected data from 500 people. | החוקרים אספו נתונים מ-500 אנשים. | information, figures | collect data; data analysis | academic | 1
+deal | v | להתמודד; לעסוק | She knows how to deal with difficult customers. | היא יודעת להתמודד עם לקוחות קשים. | handle, cope | deal with; deal in | general | 1
+decade | n | עשור | Prices have doubled in the last decade. | המחירים הוכפלו בעשור האחרון. | ten years | past decade; for decades | general | 1
+decide | v | להחליט | They decided to stay at home. | הם החליטו להישאר בבית. | choose, determine | decide to; decide on | general | 1
+decrease | v | לרדת, להקטין | The number of smokers has decreased. | מספר המעשנים ירד. | fall, reduce | decrease by; sharply decrease | academic | 1
+degree | n | תואר; מעלה; מידה | She has a degree in biology. | יש לה תואר בביולוגיה. | qualification, extent | to some degree; university degree | education | 1
+delay | n | עיכוב | There was a two-hour delay at the airport. | היה עיכוב של שעתיים בשדה התעופה. | postponement, wait | without delay; cause a delay | general | 1
+demand | n | ביקוש; דרישה | There is a high demand for nurses. | יש ביקוש גבוה לאחיות. | need, request | in demand; meet demand | economics | 1
+depend | v | להיות תלוי ב | Our plans depend on the weather. | התוכניות שלנו תלויות במזג האוויר. | rely on, rest on | depend on; it depends | general | 1
+describe | v | לתאר | Can you describe the man you saw? | האם תוכל לתאר את האיש שראית? | explain, portray | describe in detail; describe as | general | 1
+design | v | לעצב, לתכנן | The building was designed by a famous architect. | הבניין תוכנן על ידי אדריכל מפורסם. | plan, create | designed to; design a product | technology | 1
+destroy | v | להרוס | The earthquake destroyed many homes. | רעידת האדמה הרסה בתים רבים. | ruin, demolish | completely destroy; destroy evidence | general | 1
+detail | n | פרט | Please give me more details about the trip. | בבקשה תן לי פרטים נוספים על הטיול. | particular, fact | in detail; attention to detail | general | 1
+develop | v | לפתח; להתפתח | The company is developing a new product. | החברה מפתחת מוצר חדש. | create, grow | develop skills; fully developed | general | 1
+difference | n | הבדל | There is a big difference between the two plans. | יש הבדל גדול בין שתי התוכניות. | contrast, distinction | make a difference; difference between | general | 1
+direction | n | כיוון | They walked in the wrong direction. | הם הלכו בכיוון הלא נכון. | way, course | in the direction of; sense of direction | general | 1
+disappear | v | להיעלם | The sun disappeared behind the clouds. | השמש נעלמה מאחורי העננים. | vanish, fade | suddenly disappear; disappear from | general | 1
+discover | v | לגלות | Scientists discovered a new species of frog. | מדענים גילו מין חדש של צפרדע. | find, uncover | discover that; newly discovered | science | 1
+discuss | v | לדון ב | We discussed the problem for an hour. | דנו בבעיה במשך שעה. | talk about, debate | discuss with; discuss a plan | general | 1
+disease | n | מחלה | Heart disease is common in older people. | מחלות לב נפוצות אצל אנשים מבוגרים. | illness, sickness | heart disease; spread of disease | health | 1
+distance | n | מרחק | The distance between the two cities is 100 km. | המרחק בין שתי הערים הוא 100 ק"מ. | space, length | in the distance; long distance | general | 1
+divide | v | לחלק | The teacher divided the class into groups. | המורה חילק את הכיתה לקבוצות. | split, separate | divide into; divide between | general | 1
+doubt | n | ספק | There is no doubt that he is talented. | אין ספק שהוא מוכשר. | uncertainty, question | no doubt; in doubt | general | 1
+download | v | להוריד (קובץ) | You can download the app for free. | אפשר להוריד את האפליקציה בחינם. | transfer, save | download a file; free download | technology | 2
+earn | v | להרוויח | She earns a good salary. | היא מרוויחה משכורת טובה. | make, gain | earn money; earn a living | economics | 1
+economy | n | כלכלה, משק | The economy grew by three percent. | הכלכלה צמחה בשלושה אחוזים. | financial system | global economy; strong economy | economics | 1
+education | n | חינוך, השכלה | Education is the key to a better future. | החינוך הוא המפתח לעתיד טוב יותר. | schooling, learning | higher education; access to education | education | 1
+effect | n | השפעה, תוצאה | The medicine had no effect. | לתרופה לא הייתה השפעה. | result, impact | have an effect on; side effect | academic | 1
+effort | n | מאמץ | Learning a language requires a lot of effort. | לימוד שפה דורש מאמץ רב. | attempt, work | make an effort; great effort | general | 1
+elderly | adj | קשיש, מבוגר | The center helps elderly people living alone. | המרכז עוזר לקשישים שחיים לבד. | old, aged | elderly people; elderly parents | society | 2
+emergency | n | מקרה חירום | In an emergency, call this number. | במקרה חירום, התקשרו למספר הזה. | crisis, urgent situation | emergency room; state of emergency | general | 2
+emotion | n | רגש | She could not hide her emotions. | היא לא יכלה להסתיר את רגשותיה. | feeling | strong emotion; express emotions | psychology | 1
+employ | v | להעסיק | The factory employs two hundred workers. | המפעל מעסיק מאתיים עובדים. | hire, engage | employ workers; be employed | economics | 1
+encourage | v | לעודד | Parents should encourage children to read. | הורים צריכים לעודד ילדים לקרוא. | support, motivate | encourage someone to; strongly encourage | general | 1
+energy | n | אנרגיה | Solar energy is clean and renewable. | אנרגיית השמש נקייה ומתחדשת. | power, strength | solar energy; save energy | environment | 1
+enormous | adj | עצום | An enormous crowd gathered in the square. | קהל עצום התאסף בכיכר. | huge, vast | enormous amount; enormous impact | general | 2
+environment | n | סביבה | We must protect the environment. | עלינו להגן על הסביבה. | surroundings, nature | protect the environment; work environment | environment | 1
+equal | adj | שווה | All citizens should have equal rights. | לכל האזרחים צריכות להיות זכויות שוות. | same, identical | equal to; equal rights | society | 1
+especially | adv | במיוחד | I love fruit, especially apples. | אני אוהב פירות, במיוחד תפוחים. | particularly | especially for; especially when | general | 1
+event | n | אירוע | The concert was the biggest event of the year. | ההופעה הייתה האירוע הגדול של השנה. | occasion, incident | major event; sporting event | general | 1
+evidence | n | ראיה, הוכחה | There is no evidence that he was there. | אין שום ראיה שהוא היה שם. | proof, sign | strong evidence; evidence of | academic | 1
+exact | adj | מדויק | I don't know the exact date. | אני לא יודע את התאריך המדויק. | precise, accurate | exact time; exact copy | general | 1
+examine | v | לבחון, לבדוק | The doctor examined the patient carefully. | הרופא בדק את המטופל בקפידה. | inspect, study | examine closely; examine evidence | academic | 1
+example | n | דוגמה | Can you give me an example? | אתה יכול לתת לי דוגמה? | instance, case | for example; set an example | general | 1
+exchange | n | החלפה, חילופים | She went to Spain as an exchange student. | היא נסעה לספרד כסטודנטית בחילופי סטודנטים. | swap, trade | in exchange for; exchange rate | general | 2
+exist | v | להתקיים, להיות קיים | Do you believe that life exists on other planets? | האם אתה מאמין שקיימים חיים בכוכבי לכת אחרים? | be, live | still exist; exist in | science | 1
+expect | v | לצפות | We expect the results next week. | אנו מצפים לתוצאות בשבוע הבא. | anticipate, predict | expect to; as expected | general | 1
+expensive | adj | יקר | Living in the city centre is very expensive. | המגורים במרכז העיר יקרים מאוד. | costly, pricey | extremely expensive; expensive to | economics | 1
+experience | n | ניסיון; חוויה | She has ten years of teaching experience. | יש לה עשר שנות ניסיון בהוראה. | practice, event | work experience; from experience | general | 1
+experiment | n | ניסוי | The students did an experiment in the lab. | התלמידים ערכו ניסוי במעבדה. | test, trial | conduct an experiment; scientific experiment | science | 1
+explain | v | להסביר | Can you explain this rule again? | אתה יכול להסביר שוב את הכלל הזה? | clarify, describe | explain why; explain to | general | 1
+explore | v | לחקור, לסייר | They explored the old part of the city. | הם סיירו בחלק העתיק של העיר. | investigate, examine | explore ideas; explore the area | general | 1
+express | v | לבטא, להביע | He found it hard to express his feelings. | היה לו קשה להביע את רגשותיו. | communicate, state | express an opinion; express concern | general | 1

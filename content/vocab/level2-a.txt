@@ -1,0 +1,162 @@
+# Level 2 — Upper-Intermediate (part A)
+# word | pos | hebrew | example | example_he | synonyms | collocations | topic | freq
+abandon | v | לנטוש, לזנוח | The crew had to abandon the sinking ship. | הצוות נאלץ לנטוש את הספינה הטובעת. | leave, give up | abandon a plan; abandon hope | general | 2
+absorb | v | לספוג, לקלוט | Plants absorb water through their roots. | צמחים סופגים מים דרך השורשים. | soak up, take in | absorb information; absorb energy | science | 2
+abstract | adj | מופשט | Love and justice are abstract ideas. | אהבה וצדק הם רעיונות מופשטים. | theoretical, conceptual | abstract concept; abstract art | academic | 2
+academic | adj | אקדמי, לימודי | Her academic performance has improved this year. | ההישגים הלימודיים שלה השתפרו השנה. | scholarly, educational | academic year; academic success | education | 1
+accelerate | v | להאיץ | The car accelerated as it left the city. | המכונית האיצה כשיצאה מהעיר. | speed up, hasten | accelerate growth; rapidly accelerate | science | 2
+access | n | גישה | Students have free access to the library. | לסטודנטים יש גישה חופשית לספרייה. | entry, admission | access to; internet access | general | 1
+accommodate | v | להכיל; לאכלס | The hall can accommodate five hundred people. | האולם יכול להכיל חמש מאות איש. | hold, house | accommodate guests; accommodate needs | general | 2
+accompany | v | ללוות | Children must be accompanied by an adult. | ילדים חייבים להיות מלווים במבוגר. | go with, escort | be accompanied by; accompany someone | general | 2
+accomplish | v | להשלים, להשיג | We accomplished a lot in a short time. | השגנו הרבה בזמן קצר. | achieve, complete | accomplish a task; accomplish a goal | general | 2
+accurate | adj | מדויק | The weather forecast was surprisingly accurate. | תחזית מזג האוויר הייתה מדויקת באופן מפתיע. | exact, precise | accurate information; highly accurate | academic | 1
+accuse | v | להאשים | He was accused of stealing money. | הוא הואשם בגניבת כסף. | charge, blame | accuse of; falsely accuse | law | 2
+acknowledge | v | להכיר ב, להודות | He acknowledged that he had made a mistake. | הוא הודה שטעה. | admit, recognize | acknowledge the importance; widely acknowledged | academic | 2
+acquire | v | לרכוש, להשיג | Young children acquire language naturally and quickly. | ילדים צעירים רוכשים שפה באופן טבעי ומהיר. | obtain, gain | acquire skills; acquire knowledge | education | 2
+adapt | v | להסתגל; להתאים | Animals must adapt to changes in their environment. | בעלי חיים חייבים להסתגל לשינויים בסביבתם. | adjust, modify | adapt to; adapt quickly | science | 1
+adequate | adj | מספק, הולם | The room has adequate lighting for reading. | לחדר יש תאורה מספקת לקריאה. | sufficient, enough | adequate supply; adequate for | general | 2
+adjust | v | להתאים, לכוונן | You can adjust the height of the chair. | אתה יכול לכוונן את גובה הכיסא. | adapt, change | adjust to; adjust the settings | general | 2
+admire | v | להעריץ, להעריך | I really admire her courage and honesty. | אני מאוד מעריך את האומץ והכנות שלה. | respect, appreciate | admire for; greatly admire | general | 2
+admit | v | להודות; לקבל (להכניס) | She admitted that she was wrong. | היא הודתה שטעתה. | confess, acknowledge | admit that; admit to | general | 1
+adopt | v | לאמץ | The school adopted a new teaching method. | בית הספר אימץ שיטת הוראה חדשה. | take on, embrace | adopt a policy; adopt a child | general | 2
+advance | n | התקדמות | Recent advances in medicine have saved many lives. | ההתקדמויות האחרונות ברפואה הצילו חיים רבים. | progress, development | in advance; technological advance | science | 1
+affect | v | להשפיע על | The cold weather affected the crops. | מזג האוויר הקר השפיע על היבולים. | influence, impact | badly affect; directly affect | academic | 1
+aggressive | adj | תוקפני | The dog became aggressive when strangers came near. | הכלב הפך לתוקפני כשזרים התקרבו. | hostile, violent | aggressive behaviour; aggressive policy | psychology | 2
+alter | v | לשנות | We had to alter our plans because of the rain. | נאלצנו לשנות את התוכניות בגלל הגשם. | change, modify | alter the course; significantly alter | general | 2
+alternative | n | חלופה | Solar power is a clean alternative to oil. | אנרגיית השמש היא חלופה נקייה לנפט. | option, substitute | alternative to; no alternative | general | 1
+analyse | v | לנתח | Scientists analysed the samples in the lab. | מדענים ניתחו את הדגימות במעבדה. | examine, study | analyse data; carefully analyse | academic | 1
+anticipate | v | לצפות מראש | We did not anticipate so many visitors. | לא צפינו מראש כל כך הרבה מבקרים. | expect, foresee | anticipate problems; widely anticipated | general | 2
+appeal | v | למשוך; לפנות | The idea appeals to young people. | הרעיון מושך צעירים. | attract, request | appeal to; appeal for help | general | 2
+appreciate | v | להעריך | I really appreciate your help. | אני באמת מעריך את עזרתך. | value, be grateful for | greatly appreciate; appreciate the importance | general | 1
+appropriate | adj | מתאים, הולם | Jeans are not appropriate for a job interview. | ג'ינס אינם מתאימים לראיון עבודה. | suitable, proper | appropriate for; appropriate action | general | 1
+approve | v | לאשר | The committee approved the new budget. | הוועדה אישרה את התקציב החדש. | accept, authorize | approve of; officially approve | general | 2
+approximately | adv | בערך, בקירוב | The journey takes approximately two hours. | הנסיעה נמשכת בערך שעתיים. | about, roughly | approximately equal; approximately half | academic | 1
+artificial | adj | מלאכותי | The drink contains artificial colours. | המשקה מכיל צבעים מלאכותיים. | synthetic, man-made | artificial intelligence; artificial light | technology | 2
+assess | v | להעריך, לאמוד | Teachers assess students in different ways. | מורים מעריכים תלמידים בדרכים שונות. | evaluate, judge | assess the damage; assess the risk | academic | 1
+assign | v | להקצות, להטיל | The teacher assigned homework for the weekend. | המורה הטיל שיעורי בית לסוף השבוע. | allocate, give | assign a task; assign to | education | 2
+assist | v | לסייע | Volunteers assist the nurses in the hospital. | מתנדבים מסייעים לאחיות בבית החולים. | help, aid | assist in; assist with | general | 2
+associate | v | לקשר, לשייך | Many people associate summer with holidays. | אנשים רבים מקשרים את הקיץ לחופשות. | connect, link | associate with; be associated with | academic | 1
+assume | v | להניח | I assume that you have read the book. | אני מניח שקראת את הספר. | suppose, presume | assume that; widely assumed | academic | 1
+assure | v | להבטיח, להרגיע | I assure you that everything is fine. | אני מבטיח לך שהכול בסדר. | promise, guarantee | assure someone that; rest assured | general | 2
+atmosphere | n | אטמוספרה; אווירה | The restaurant has a friendly atmosphere. | במסעדה יש אווירה ידידותית. | mood, air | relaxed atmosphere; Earth's atmosphere | general | 2
+authority | n | סמכות; רשות | The local authorities closed the road. | הרשויות המקומיות סגרו את הכביש. | power, administration | local authority; in authority | society | 1
+automatic | adj | אוטומטי | The doors of the building are automatic. | הדלתות של הבניין אוטומטיות. | self-operating, mechanical | automatic response; fully automatic | technology | 2
+barrier | n | מחסום | Language can be a barrier to communication. | שפה עלולה להיות מחסום לתקשורת. | obstacle, wall | language barrier; barrier to | general | 2
+bias | n | הטיה, משוא פנים | The study was criticized for its bias. | המחקר זכה לביקורת בשל ההטיה שבו. | prejudice, partiality | bias against; without bias | academic | 2
+bond | n | קשר | There is a strong bond between the twins. | יש קשר חזק בין התאומים. | connection, link | close bond; form a bond | society | 2
+boundary | n | גבול | The river forms the boundary between the two countries. | הנהר מהווה את הגבול בין שתי המדינות. | border, limit | set boundaries; boundary between | general | 2
+breakthrough | n | פריצת דרך | Scientists have made a breakthrough in cancer research. | מדענים השיגו פריצת דרך במחקר הסרטן. | discovery, advance | major breakthrough; make a breakthrough | science | 2
+broad | adj | רחב | The course covers a broad range of topics. | הקורס מכסה מגוון רחב של נושאים. | wide, extensive | broad range; in broad terms | general | 2
+capable | adj | מסוגל | She is capable of running the company alone. | היא מסוגלת לנהל את החברה לבדה. | able, competent | capable of; highly capable | general | 1
+capacity | n | קיבולת; יכולת | The stadium has a capacity of 50,000 people. | הקיבולת של האצטדיון היא 50,000 איש. | ability, volume | full capacity; capacity for | general | 2
+category | n | קטגוריה | The books are arranged by category. | הספרים מסודרים לפי קטגוריה. | class, group | fall into a category; category of | academic | 1
+caution | n | זהירות | Drivers should use caution on wet roads. | נהגים צריכים לנקוט זהירות בכבישים רטובים. | care, wariness | with caution; treat with caution | general | 2
+cease | v | לחדול, להפסיק | The factory ceased production last year. | המפעל הפסיק את הייצור בשנה שעברה. | stop, end | cease to exist; cease operations | academic | 2
+chemical | n | חומר כימי | Some chemicals are dangerous to humans. | חלק מהחומרים הכימיים מסוכנים לבני אדם. | substance, compound | toxic chemical; chemical reaction | science | 2
+circumstance | n | נסיבה | Under no circumstances should you open the door. | בשום נסיבות אל תפתח את הדלת. | situation, condition | under the circumstances; in certain circumstances | general | 2
+cite | v | לצטט; לציין | The author cites several studies to support her argument. | המחברת מצטטת כמה מחקרים כדי לתמוך בטענתה. | quote, mention | cite an example; widely cited | academic | 2
+civil | adj | אזרחי | Civil rights are protected by law. | זכויות האזרח מוגנות בחוק. | public, civic | civil war; civil rights | society | 2
+clarify | v | להבהיר | Could you clarify what you mean? | תוכל להבהיר למה אתה מתכוון? | explain, make clear | clarify the situation; clarify a point | academic | 2
+classify | v | לסווג | Scientists classify animals into groups. | מדענים מסווגים בעלי חיים לקבוצות. | categorize, sort | classify as; classify into | science | 2
+coincidence | n | צירוף מקרים | It was a coincidence that we met at the airport. | זה היה צירוף מקרים שנפגשנו בשדה התעופה. | chance, accident | by coincidence; pure coincidence | general | 2
+collapse | v | לקרוס | The old bridge collapsed during the storm. | הגשר הישן קרס במהלך הסופה. | fall down, break down | suddenly collapse; economic collapse | general | 2
+colleague | n | עמית לעבודה | She went to lunch with her colleagues. | היא יצאה לארוחת צהריים עם עמיתיה. | co-worker, associate | work colleague; former colleague | society | 2
+combine | v | לשלב | The course combines theory and practice. | הקורס משלב תיאוריה ומעשה. | merge, join | combine with; combined effect | general | 1
+commit | v | לבצע (עבירה); להתחייב | He was accused of committing a crime. | הוא הואשם בביצוע פשע. | carry out, pledge | commit a crime; commit to | law | 2
+communicate | v | לתקשר | Dolphins communicate with each other using sounds. | דולפינים מתקשרים זה עם זה באמצעות צלילים. | interact, convey | communicate with; communicate effectively | general | 1
+complex | adj | מורכב | The human brain is extremely complex. | המוח האנושי מורכב ביותר. | complicated, intricate | complex system; highly complex | academic | 1
+component | n | רכיב | Trust is an important component of any relationship. | אמון הוא רכיב חשוב בכל מערכת יחסים. | part, element | key component; essential component | academic | 2
+concentrate | v | להתרכז | It is hard to concentrate when it is noisy. | קשה להתרכז כשיש רעש. | focus | concentrate on; unable to concentrate | psychology | 1
+concept | n | מושג | The concept of time is difficult to explain. | קשה להסביר את מושג הזמן. | idea, notion | basic concept; concept of | academic | 1
+conclude | v | להסיק; לסיים | The researchers concluded that the drug was safe. | החוקרים הסיקו שהתרופה בטוחה. | infer, finish | conclude that; conclude with | academic | 1
+conduct | v | לערוך, לנהל | The university conducted a survey of students. | האוניברסיטה ערכה סקר בקרב הסטודנטים. | carry out, perform | conduct research; conduct an experiment | academic | 1
+conflict | n | סכסוך, עימות | The conflict between the two countries lasted years. | הסכסוך בין שתי המדינות נמשך שנים. | dispute, clash | in conflict with; armed conflict | society | 1
+confront | v | להתעמת עם, להתמודד | She finally confronted her fears. | לבסוף היא התמודדה עם פחדיה. | face, challenge | confront a problem; be confronted with | general | 2
+consequence | n | תוצאה, השלכה | Every decision we make has consequences. | לכל החלטה שאנו מקבלים יש השלכות. | result, outcome | as a consequence; serious consequences | academic | 1
+considerable | adj | ניכר, משמעותי | The project required a considerable amount of time. | הפרויקט דרש כמות זמן ניכרת. | significant, substantial | considerable amount; considerable effort | academic | 2
+consist | v | להיות מורכב מ | The team consists of five members. | הצוות מורכב מחמישה חברים. | be made up, comprise | consist of; consist in | academic | 1
+constant | adj | קבוע, מתמיד | The machine makes a constant noise. | המכונה משמיעה רעש מתמיד. | continuous, steady | constant pressure; constant temperature | general | 2
+construct | v | לבנות | They plan to construct a new school. | הם מתכננים לבנות בית ספר חדש. | build, create | construct a building; carefully constructed | general | 2
+consume | v | לצרוך | Americans consume a lot of sugar. | אמריקאים צורכים הרבה סוכר. | use, eat | consume energy; consume food | economics | 1
+contemporary | adj | עכשווי, בן זמננו | The museum shows contemporary art. | המוזיאון מציג אמנות עכשווית. | modern, current | contemporary art; contemporary society | culture | 2
+context | n | הקשר | You can guess the meaning of a word from its context. | אפשר לנחש את משמעות המילה מההקשר שלה. | setting, background | in context; historical context | academic | 1
+contrast | n | ניגוד | There is a sharp contrast between rich and poor. | יש ניגוד חד בין עשירים לעניים. | difference, opposition | in contrast; by contrast | academic | 1
+contribute | v | לתרום | Many factors contributed to the crisis. | גורמים רבים תרמו למשבר. | add to, give | contribute to; contribute money | academic | 1
+controversial | adj | שנוי במחלוקת | The new law is highly controversial. | החוק החדש שנוי מאוד במחלוקת. | disputed, debatable | controversial issue; highly controversial | society | 2
+convenient | adj | נוח | Is Monday a convenient time for you? | האם יום שני זמן נוח עבורך? | suitable, handy | convenient for; convenient location | general | 2
+convert | v | להמיר | The old factory was converted into apartments. | המפעל הישן הוסב לדירות. | change, transform | convert into; convert energy | general | 2
+cooperate | v | לשתף פעולה | The two companies agreed to cooperate. | שתי החברות הסכימו לשתף פעולה. | collaborate, work together | cooperate with; fully cooperate | general | 2
+crisis | n | משבר | The country is facing an economic crisis. | המדינה ניצבת בפני משבר כלכלי. | emergency, disaster | economic crisis; in crisis | economics | 1
+criterion | n | קריטריון, אמת מידה | What criteria do you use to choose a school? | באילו קריטריונים אתה משתמש כדי לבחור בית ספר? | standard, measure | meet the criteria; selection criteria | academic | 2
+critical | adj | ביקורתי; קריטי | The next few hours are critical for the patient. | השעות הקרובות קריטיות עבור המטופל. | crucial, disapproving | critical of; critical thinking | academic | 1
+crucial | adj | מכריע, חיוני | Sleep is crucial for good health. | השינה חיונית לבריאות טובה. | vital, essential | crucial role; crucial for | academic | 1
+currency | n | מטבע (כסף) | The euro is the currency of many European countries. | האירו הוא המטבע של מדינות רבות באירופה. | money | foreign currency; local currency | economics | 2
+current | adj | נוכחי | The current situation is very difficult. | המצב הנוכחי קשה מאוד. | present, existing | current events; current situation | general | 1
+debate | n | ויכוח, דיון | There is a debate about the use of animals in research. | יש ויכוח על השימוש בבעלי חיים במחקר. | discussion, argument | public debate; heated debate | society | 1
+decline | v | לרדת, לפחות | The number of birds has declined sharply. | מספר הציפורים ירד בחדות. | decrease, fall | sharply decline; decline in | academic | 1
+dedicate | v | להקדיש | She dedicated her life to helping the poor. | היא הקדישה את חייה לעזרה לעניים. | devote, commit | dedicate to; dedicated to | general | 2
+define | v | להגדיר | It is hard to define happiness. | קשה להגדיר אושר. | describe, explain | clearly define; define as | academic | 1
+deliberately | adv | בכוונה | He deliberately broke the window. | הוא שבר את החלון בכוונה. | intentionally, on purpose | deliberately ignore; deliberately avoid | general | 2
+democracy | n | דמוקרטיה | Free elections are the basis of democracy. | בחירות חופשיות הן הבסיס לדמוקרטיה. | self-government | in a democracy; parliamentary democracy | society | 2
+demonstrate | v | להדגים; להפגין | The study demonstrates the importance of exercise. | המחקר מדגים את חשיבות הפעילות הגופנית. | show, prove | clearly demonstrate; demonstrate that | academic | 1
+deny | v | להכחיש; לשלול | He denied taking the money. | הוא הכחיש שלקח את הכסף. | refuse, reject | deny that; strongly deny | general | 1
+deserve | v | להיות ראוי ל | You deserve a holiday after all that work. | מגיעה לך חופשה אחרי כל העבודה הזו. | merit, earn | deserve credit; well deserved | general | 2
+desire | n | רצון, תשוקה | He has a strong desire to succeed. | יש לו רצון עז להצליח. | wish, longing | desire for; strong desire | psychology | 2
+despite | prep | למרות | Despite the rain, the game continued. | למרות הגשם, המשחק נמשך. | in spite of | despite the fact that | academic | 1
+detect | v | לגלות, לזהות | The test can detect the disease early. | הבדיקה יכולה לזהות את המחלה מוקדם. | discover, notice | detect a problem; difficult to detect | science | 2
+determine | v | לקבוע | Genes determine the colour of your eyes. | הגנים קובעים את צבע העיניים שלך. | decide, establish | determine whether; determined to | academic | 1
+device | n | מכשיר | A smartphone is a useful device. | הטלפון החכם הוא מכשיר שימושי מאוד. | gadget, tool | electronic device; mobile device | technology | 1
+devote | v | להקדיש | He devoted his weekends to studying. | הוא הקדיש את סופי השבוע ללימודים. | dedicate, give | devote time to; devote oneself | general | 2
+diagnose | v | לאבחן | The doctor diagnosed her with diabetes. | הרופא אבחן אצלה סוכרת. | identify, detect | diagnose with; diagnose a disease | health | 2
+dimension | n | ממד | The problem has a social dimension as well. | לבעיה יש גם ממד חברתי. | aspect, size | new dimension; three dimensions | academic | 2
+diminish | v | לפחות, להקטין | The pain diminished after a few hours. | הכאב פחת לאחר כמה שעות. | decrease, lessen | diminish over time; greatly diminish | academic | 2
+disaster | n | אסון | The flood was a terrible disaster. | השיטפון היה אסון נורא. | catastrophe, tragedy | natural disaster; end in disaster | general | 1
+discipline | n | משמעת; תחום דעת | Learning an instrument requires discipline. | לימוד נגינה דורש משמעת. | self-control, field | strict discipline; academic discipline | education | 2
+display | v | להציג | The museum displays ancient coins. | המוזיאון מציג מטבעות עתיקים. | show, exhibit | on display; display information | general | 2
+distinguish | v | להבחין, להבדיל | Can you distinguish between the two sounds? | אתה יכול להבחין בין שני הצלילים? | differentiate, tell apart | distinguish between; distinguish from | academic | 2
+distribute | v | לחלק, להפיץ | Volunteers distributed food to the families. | מתנדבים חילקו מזון למשפחות. | hand out, spread | distribute evenly; distribute to | general | 2
+domestic | adj | ביתי; פנים-ארצי | Domestic flights are cheaper than international ones. | טיסות פנים-ארציות זולות מטיסות בינלאומיות. | home, internal | domestic animals; domestic policy | society | 2
+dominant | adj | שולט, דומיננטי | English is the dominant language on the internet. | אנגלית היא השפה הדומיננטית באינטרנט. | main, leading | dominant role; dominant position | academic | 2
+dramatic | adj | דרמטי | There has been a dramatic increase in prices. | חלה עלייה דרמטית במחירים. | sudden, striking | dramatic change; dramatic effect | general | 2
+efficient | adj | יעיל | This new heater is very efficient. | המחמם החדש הזה יעיל מאוד. | effective, productive | energy efficient; highly efficient | technology | 1
+element | n | יסוד, רכיב | Trust is a key element of success. | אמון הוא רכיב מפתח בהצלחה. | part, component | key element; element of surprise | academic | 1
+eliminate | v | לחסל, להסיר | The new system eliminates the need for paper. | המערכת החדשה מבטלת את הצורך בנייר. | remove, get rid of | eliminate the risk; completely eliminate | general | 2
+emerge | v | להופיע, לצוץ | New problems emerged during the project. | בעיות חדשות צצו במהלך הפרויקט. | appear, arise | emerge from; emerge as | academic | 2
+emphasize | v | להדגיש | The teacher emphasized the importance of reading. | המורה הדגיש את חשיבות הקריאה. | stress, highlight | emphasize the need; strongly emphasize | academic | 1
+enable | v | לאפשר | The new road enables faster travel. | הכביש החדש מאפשר נסיעה מהירה יותר. | allow, permit | enable someone to | academic | 1
+encounter | v | להיתקל | We encountered many problems along the way. | נתקלנו בבעיות רבות לאורך הדרך. | meet, come across | encounter difficulties; encounter resistance | general | 2
+enhance | v | לשפר, להגביר | Music can enhance your mood. | מוזיקה יכולה לשפר את מצב הרוח. | improve, increase | enhance performance; greatly enhance | academic | 2
+ensure | v | להבטיח, לוודא | Please ensure that all doors are locked. | אנא וודאו שכל הדלתות נעולות. | make sure, guarantee | ensure that; ensure safety | academic | 1
+entire | adj | שלם, כל | The entire city was without electricity. | כל העיר הייתה ללא חשמל. | whole, complete | entire world; the entire time | general | 1
+establish | v | לייסד, לקבוע | The company was established in 1990. | החברה נוסדה ב-1990. | found, set up | establish a business; establish that | academic | 1
+estimate | v | להעריך (כמות) | Experts estimate that the project will cost millions. | מומחים מעריכים שהפרויקט יעלה מיליונים. | calculate, judge | rough estimate; estimate the cost | academic | 1
+ethical | adj | אתי, מוסרי | Testing on animals raises ethical questions. | ניסויים בבעלי חיים מעוררים שאלות אתיות. | moral, principled | ethical issues; ethical standards | society | 2
+evaluate | v | להעריך, לשפוט | We need to evaluate the results carefully. | עלינו להעריך את התוצאות בקפידה. | assess, judge | evaluate the effectiveness; carefully evaluate | academic | 1
+eventually | adv | בסופו של דבר | He eventually found a job. | בסופו של דבר הוא מצא עבודה. | finally, in the end | eventually lead to | general | 1
+evident | adj | ברור, גלוי | It was evident that she was unhappy. | היה ברור שהיא לא מאושרת. | clear, obvious | it is evident that; self-evident | academic | 2
+evolve | v | להתפתח | Languages slowly evolve over many centuries. | שפות מתפתחות לאט במשך מאות שנים. | develop, change | evolve into; evolve from | science | 2
+exceed | v | לחרוג מ, לעלות על | The cost exceeded our budget. | העלות חרגה מהתקציב שלנו. | surpass, go beyond | exceed expectations; exceed the limit | academic | 2
+exclude | v | להוציא, לא לכלול | The price of the trip excludes meals. | מחיר הטיול אינו כולל ארוחות. | leave out, omit | exclude from; excluding tax | general | 2
+expand | v | להרחיב; להתרחב | The company plans to expand into Asia. | החברה מתכננת להתרחב לאסיה. | grow, extend | expand into; rapidly expand | economics | 1
+expert | n | מומחה | She is an expert in ancient history. | היא מומחית בהיסטוריה עתיקה. | specialist, authority | expert on; expert advice | general | 1
+exploit | v | לנצל | The company was accused of exploiting its workers. | החברה הואשמה בניצול עובדיה. | take advantage of, use | exploit resources; exploit workers | society | 2
+expose | v | לחשוף | Do not expose the film to light. | אל תחשוף את הסרט לאור. | reveal, uncover | expose to; be exposed to | general | 2
+extend | v | להאריך; להרחיב | They extended their stay by two days. | הם האריכו את שהותם ביומיים. | lengthen, expand | extend a deadline; extend to | general | 2
+extensive | adj | נרחב | The storm caused extensive damage. | הסופה גרמה נזק נרחב. | wide, comprehensive | extensive research; extensive knowledge | academic | 2
+extent | n | מידה, היקף | To some extent, I agree with you. | במידה מסוימת, אני מסכים איתך. | degree, scope | to some extent; to what extent | academic | 1
+extinct | adj | נכחד | Dinosaurs became extinct millions of years ago. | הדינוזאורים נכחדו לפני מיליוני שנים. | vanished, dead | become extinct; extinct species | environment | 2
+extreme | adj | קיצוני | The region suffers from extreme heat. | האזור סובל מחום קיצוני. | severe, intense | extreme weather; extreme poverty | general | 2
+facility | n | מתקן | The school has excellent sports facilities. | לבית הספר יש מתקני ספורט מצוינים. | equipment, building | sports facilities; medical facility | general | 2
+factor | n | גורם | Diet is an important factor in health. | תזונה היא גורם חשוב בבריאות. | element, cause | key factor; risk factor | academic | 1
+fascinating | adj | מרתק | The documentary was absolutely fascinating. | הסרט התיעודי היה מרתק לחלוטין. | interesting, captivating | fascinating story; find fascinating | general | 2
+favourable | adj | נוח, חיובי | The weather was favourable for sailing. | מזג האוויר היה נוח להפלגה. | positive, advantageous | favourable conditions; favourable opinion | general | 2
+flexible | adj | גמיש | I have flexible working hours. | יש לי שעות עבודה גמישות. | adaptable, adjustable | flexible hours; flexible approach | general | 2
+fluent | adj | שוטף, רהוט | She is fluent in four languages. | היא שולטת בארבע שפות על בוריין. | articulate, proficient | fluent in; fluent English | education | 2
+forbid | v | לאסור | The law forbids smoking in restaurants. | החוק אוסר עישון במסעדות. | ban, prohibit | forbid someone to; strictly forbidden | law | 2
+fortune | n | הון; מזל | He made a fortune selling computers. | הוא עשה הון ממכירת מחשבים. | wealth, luck | make a fortune; good fortune | economics | 2
+foundation | n | יסוד; קרן | Trust is the foundation of a good relationship. | אמון הוא היסוד של מערכת יחסים טובה. | basis, base | lay the foundation; charitable foundation | general | 2
+frustrate | v | לתסכל | The slow internet frustrated everyone. | האינטרנט האיטי תסכל את כולם. | annoy, discourage | frustrated with; frustrate efforts | psychology | 2
+fundamental | adj | יסודי, בסיסי | Freedom of speech is a fundamental right. | חופש הביטוי הוא זכות יסוד. | basic, essential | fundamental change; fundamental principle | academic | 1
+generate | v | לייצר, להפיק | Wind turbines generate clean electricity. | טורבינות רוח מייצרות חשמל נקי. | produce, create | generate income; generate interest | academic | 1
+genuine | adj | אמיתי, כן | The painting is a genuine Picasso. | הציור הוא פיקאסו אמיתי. | real, authentic | genuine interest; genuine concern | general | 2
+guarantee | v | להבטיח, לערוב | We guarantee delivery within three days. | אנו מבטיחים משלוח תוך שלושה ימים. | ensure, promise | guarantee that; money-back guarantee | economics | 2

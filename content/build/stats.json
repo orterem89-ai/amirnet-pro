@@ -1,0 +1,52 @@
+{
+  "vocab": {
+    "total": 1041,
+    "passed": 1041,
+    "needs_review": 0,
+    "failed": 0,
+    "byLevel": [
+      388,
+      333,
+      320
+    ],
+    "withIPA": 1041
+  },
+  "sc": {
+    "total": 305,
+    "passed": 305,
+    "needs_review": 0,
+    "failed": 0,
+    "byDifficulty": [
+      75,
+      80,
+      79,
+      71
+    ],
+    "examPool": 100
+  },
+  "rs": {
+    "total": 203,
+    "passed": 203,
+    "needs_review": 0,
+    "failed": 0,
+    "byDifficulty": [
+      48,
+      51,
+      53,
+      51
+    ],
+    "examPool": 67
+  },
+  "rc": {
+    "total": 250,
+    "passed": 250,
+    "needs_review": 0,
+    "failed": 0,
+    "passages": 50,
+    "examPassages": 8
+  },
+  "mockExams": {
+    "full": 6,
+    "short": 4
+  }
+}

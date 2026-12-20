@@ -1,0 +1,175 @@
+# Level 2 — Upper-Intermediate (part B)
+# word | pos | hebrew | example | example_he | synonyms | collocations | topic | freq
+hazard | n | סכנה, מפגע | Smoking is a serious health hazard. | עישון הוא סכנה בריאותית חמורה. | danger, risk | health hazard; fire hazard | health | 2
+highlight | v | להדגיש | The report highlights the need for more teachers. | הדו"ח מדגיש את הצורך במורים נוספים. | emphasize, stress | highlight the importance; highlight a problem | academic | 1
+hypothesis | n | השערה | The experiment was designed to test the hypothesis. | הניסוי תוכנן כדי לבדוק את ההשערה. | theory, assumption | test a hypothesis; working hypothesis | science | 2
+identical | adj | זהה | The two pictures look identical. | שתי התמונות נראות זהות לחלוטין. | same, alike | identical twins; identical to | general | 2
+illustrate | v | להמחיש | The chart illustrates the rise in prices. | התרשים ממחיש את עליית המחירים. | show, demonstrate | illustrate a point; clearly illustrate | academic | 1
+immense | adj | עצום | The project requires an immense amount of work. | הפרויקט דורש כמות עבודה עצומה. | huge, enormous | immense pressure; immense value | general | 2
+implement | v | ליישם, לבצע | The government will implement the new plan next year. | הממשלה תיישם את התוכנית החדשה בשנה הבאה. | carry out, execute | implement a policy; fully implement | academic | 2
+imply | v | לרמוז, להשתמע | His silence implied that he agreed. | השתיקה שלו רמזה שהוא מסכים. | suggest, hint | imply that; strongly imply | academic | 1
+impose | v | להטיל, לכפות | The government imposed a new tax on cigarettes. | הממשלה הטילה מס חדש על סיגריות. | introduce, enforce | impose a ban; impose restrictions | law | 2
+impress | v | להרשים | She impressed everyone with her knowledge. | היא הרשימה את כולם בידע שלה. | amaze, influence | impress someone; deeply impressed | general | 2
+incentive | n | תמריץ | The company offers incentives to its best workers. | החברה מציעה תמריצים לעובדיה הטובים ביותר. | motivation, reward | financial incentive; incentive to | economics | 2
+incident | n | תקרית | The police are investigating the incident. | המשטרה חוקרת את התקרית. | event, occurrence | serious incident; without incident | general | 2
+incorporate | v | לשלב, לכלול | The new design incorporates many safety features. | העיצוב החדש משלב מאפייני בטיחות רבים. | include, integrate | incorporate into; incorporate ideas | academic | 2
+indeed | adv | אכן, אמנם | The test was indeed very difficult. | המבחן אכן היה קשה מאוד. | certainly, really | yes indeed; very good indeed | academic | 1
+inevitable | adj | בלתי נמנע | Change is inevitable in every organization. | שינוי הוא בלתי נמנע בכל ארגון. | unavoidable, certain | seem inevitable; almost inevitable | academic | 2
+infection | n | זיהום (רפואי) | The wound became infected and needed treatment. | הפצע הזדהם והיה זקוק לטיפול. | disease, contamination | risk of infection; bacterial infection | health | 2
+inherit | v | לרשת | She inherited the house from her grandmother. | היא ירשה את הבית מסבתה. | receive, be left | inherit from; inherit a fortune | general | 2
+initial | adj | ראשוני, התחלתי | The initial results look promising. | התוצאות הראשוניות נראות מבטיחות. | first, early | initial stage; initial reaction | academic | 1
+innovation | n | חדשנות, המצאה | The company is known for its innovation. | החברה ידועה בחדשנות שלה. | invention, new idea | technological innovation; encourage innovation | technology | 2
+insight | n | תובנה | The book offers insight into the life of a soldier. | הספר מציע תובנה על חייו של חייל. | understanding, perception | gain insight; valuable insight | academic | 2
+insist | v | להתעקש | She insisted on paying for dinner. | היא התעקשה לשלם על ארוחת הערב. | demand, maintain | insist on; insist that | general | 2
+inspire | v | לעורר השראה | Her story inspired many young women. | הסיפור שלה עורר השראה בצעירות רבות. | motivate, encourage | inspire confidence; be inspired by | general | 2
+instance | n | מקרה, דוגמה | In this instance, the rule does not apply. | במקרה הזה, הכלל אינו חל. | example, case | for instance; in this instance | academic | 1
+institution | n | מוסד | Universities are important educational institutions. | אוניברסיטאות הן מוסדות חינוך חשובים. | organization, establishment | financial institution; academic institution | society | 1
+integrate | v | לשלב, לשלב בחברה | The program helps immigrants integrate into society. | התוכנית עוזרת למהגרים להשתלב בחברה. | combine, include | integrate into; fully integrated | society | 2
+intense | adj | עז, אינטנסיבי | The pain in his leg was intense. | הכאב ברגל שלו היה עז. | strong, extreme | intense pressure; intense heat | general | 2
+interpret | v | לפרש | Different people interpret the poem in different ways. | אנשים שונים מפרשים את השיר בדרכים שונות. | explain, understand | interpret data; interpret as | academic | 1
+investigate | v | לחקור | The police are investigating the robbery. | המשטרה חוקרת את השוד. | examine, look into | investigate a crime; thoroughly investigate | law | 1
+isolate | v | לבודד | The village was isolated by the heavy snow. | הכפר בודד בגלל השלג הכבד. | separate, cut off | isolate from; feel isolated | general | 2
+justify | v | להצדיק | Nothing can ever justify violence against children. | שום דבר אינו יכול להצדיק אלימות כלפי ילדים. | defend, explain | justify a decision; difficult to justify | academic | 2
+labour | n | עבודה; כוח עבודה | The factory relies on cheap labour. | המפעל מסתמך על כוח עבודה זול. | work, workforce | labour market; manual labour | economics | 2
+launch | v | להשיק; לשגר | The company will launch a new phone next month. | החברה תשיק טלפון חדש בחודש הבא. | start, introduce | launch a product; launch a campaign | economics | 2
+legal | adj | חוקי, משפטי | Is it legal to park here? | האם זה חוקי לחנות כאן? | lawful, permitted | legal action; legal system | law | 1
+legislation | n | חקיקה | New legislation protects workers' rights. | חקיקה חדשה מגינה על זכויות העובדים. | law, laws | introduce legislation; pass legislation | law | 2
+liberty | n | חירות | Every citizen has the right to liberty. | לכל אזרח יש זכות לחירות. | freedom, independence | individual liberty; civil liberties | society | 2
+likely | adj | סביר, צפוי | It is likely to rain this afternoon. | סביר שירד גשם אחר הצהריים. | probable, expected | likely to; more likely | academic | 1
+link | n | קשר, חוליה | There is a clear link between smoking and cancer. | יש קשר ברור בין עישון לסרטן. | connection, relationship | link between; strong link | academic | 1
+literacy | n | אוריינות, ידיעת קרוא וכתוב | The program aims to improve literacy among adults. | התוכנית שואפת לשפר את האוריינות בקרב מבוגרים. | reading ability | literacy rate; computer literacy | education | 2
+logical | adj | הגיוני | There must be a logical explanation. | חייב להיות הסבר הגיוני לזה. | reasonable, rational | logical conclusion; logical step | academic | 2
+mature | adj | בוגר | She is very mature for her age. | היא בוגרת מאוד לגילה. | grown-up, adult | mature student; emotionally mature | psychology | 2
+mechanism | n | מנגנון | Scientists do not fully understand the mechanism. | מדענים אינם מבינים לגמרי את המנגנון. | process, system | defence mechanism; mechanism for | science | 2
+mental | adj | נפשי, שכלי | Exercise is good for mental health. | פעילות גופנית טובה לבריאות הנפשית. | psychological, intellectual | mental health; mental illness | health | 1
+merely | adv | רק, בסך הכול | It was merely a suggestion. | זו הייתה בסך הכול הצעה קטנה. | only, simply | merely a; not merely | academic | 2
+migrate | v | לנדוד, להגר | Many birds migrate south in winter. | ציפורים רבות נודדות דרומה בחורף. | move, relocate | migrate to; migrate from | environment | 2
+minimum | n | מינימום | You need a minimum of three years' experience. | נדרש מינימום של שלוש שנות ניסיון. | least, lowest | at a minimum; minimum wage | general | 1
+minor | adj | קטן, משני | It was only a minor injury. | זו הייתה רק פציעה קלה. | small, slight | minor problem; minor changes | general | 1
+modify | v | לשנות, להתאים | We modified the plan after the meeting. | שינינו את התוכנית אחרי הפגישה. | change, adjust | modify behaviour; genetically modified | academic | 2
+monitor | v | לנטר, לעקוב | Doctors monitored her condition closely. | הרופאים עקבו מקרוב אחר מצבה. | watch, track | closely monitor; monitor progress | academic | 2
+moral | adj | מוסרי | He felt a moral duty to help. | הוא חש חובה מוסרית לעזור. | ethical, principled | moral values; moral obligation | society | 2
+motivate | v | להניע, להמריץ | Good teachers motivate their students. | מורים טובים מניעים את תלמידיהם. | inspire, encourage | motivate to; highly motivated | psychology | 2
+mutual | adj | הדדי | Their friendship is based on mutual respect. | החברות שלהם מבוססת על כבוד הדדי. | shared, common | mutual respect; mutual benefit | society | 2
+negotiate | v | לנהל משא ומתן | The union negotiated higher wages. | האיגוד ניהל משא ומתן על שכר גבוה יותר. | bargain, discuss | negotiate with; negotiate an agreement | economics | 2
+neglect | v | להזניח | He neglected his studies and failed. | הוא הזניח את לימודיו ונכשל. | ignore, disregard | neglect duties; child neglect | general | 2
+nevertheless | adv | אף על פי כן | The task was difficult; nevertheless, she finished it. | המשימה הייתה קשה; אף על פי כן, היא סיימה אותה. | however, still | | academic | 1
+notion | n | רעיון, מושג | The notion that money brings happiness is common. | הרעיון שכסף מביא אושר נפוץ. | idea, belief | the notion that; reject the notion | academic | 2
+numerous | adj | רבים | The book has numerous mistakes. | יש בספר טעויות רבות מאוד. | many, countless | numerous times; numerous studies | academic | 1
+objective | n | מטרה, יעד | The main objective is to reduce costs. | המטרה העיקרית היא להפחית עלויות. | goal, aim | main objective; achieve an objective | academic | 2
+oblige | v | לחייב | The law obliges employers to pay a minimum wage. | החוק מחייב מעסיקים לשלם שכר מינימום. | require, force | be obliged to; feel obliged | law | 2
+observe | v | לצפות, להבחין | Scientists observed the animals for months. | מדענים צפו בבעלי החיים במשך חודשים. | watch, notice | carefully observe; observe that | science | 1
+occupy | v | לתפוס, לאכלס | The army occupied the city. | הצבא כבש את העיר. | fill, take over | occupy space; be occupied with | general | 2
+operate | v | להפעיל; לנתח | He knows how to operate the machine. | הוא יודע להפעיל את המכונה. | run, use | operate a machine; operate on | technology | 1
+oppose | v | להתנגד | Many residents oppose the new airport. | תושבים רבים מתנגדים לשדה התעופה החדש. | resist, object to | strongly oppose; be opposed to | society | 1
+optimistic | adj | אופטימי | She is optimistic about the future. | היא אופטימית לגבי העתיד. | hopeful, positive | optimistic about; cautiously optimistic | psychology | 2
+outcome | n | תוצאה | Nobody can predict the outcome of the election. | איש אינו יכול לחזות את תוצאות הבחירות. | result, consequence | final outcome; positive outcome | academic | 1
+overcome | v | להתגבר | She had to overcome many difficulties to succeed. | היא נאלצה להתגבר על קשיים רבים כדי להצליח. | defeat, conquer | overcome difficulties; overcome fear | general | 1
+overlook | v | להתעלם, לא לשים לב; להשקיף | It is easy to overlook small mistakes. | קל לא לשים לב לטעויות קטנות. | miss, ignore | easily overlooked; overlook the sea | general | 2
+participant | n | משתתף | Each participant received a small gift. | כל משתתף קיבל מתנה קטנה. | member, contributor | study participant; active participant | academic | 2
+perceive | v | לתפוס, לראות (בעיני) | Many people perceive the city as dangerous. | אנשים רבים תופסים את העיר כמסוכנת. | see, view | perceive as; widely perceived | academic | 2
+permanent | adj | קבוע, תמידי | He is looking for a permanent job. | הוא מחפש עבודה קבועה. | lasting, constant | permanent job; permanent damage | general | 2
+perspective | n | נקודת מבט | Try to see the problem from a different perspective. | נסה לראות את הבעיה מנקודת מבט אחרת. | point of view, angle | from a perspective; put into perspective | academic | 1
+phenomenon | n | תופעה | Rainbows are a natural phenomenon. | קשתות בענן הן תופעת טבע. | event, occurrence | natural phenomenon; social phenomenon | science | 2
+portion | n | חלק, מנה | A large portion of the budget goes to education. | חלק גדול מהתקציב מופנה לחינוך. | part, share | large portion; portion of | general | 2
+potential | adj | פוטנציאלי, אפשרי | The new drug has potential benefits. | לתרופה החדשה יש יתרונות פוטנציאליים. | possible, likely | potential risk; potential customers | academic | 1
+precise | adj | מדויק | The instructions were clear and precise. | ההוראות היו ברורות ומדויקות. | exact, accurate | precise details; to be precise | academic | 2
+preserve | v | לשמר | We must preserve our natural resources. | עלינו לשמר את משאבי הטבע שלנו. | protect, conserve | preserve the environment; well preserved | environment | 2
+presume | v | להניח | I presume you have heard the news. | אני מניח ששמעת את החדשות. | assume, suppose | presume that; presumed innocent | academic | 2
+prevalent | adj | נפוץ, רווח | The disease is prevalent in tropical areas. | המחלה נפוצה באזורים טרופיים. | common, widespread | prevalent in; increasingly prevalent | academic | 3
+primary | adj | עיקרי, ראשוני | The primary cause of the fire is unknown. | הסיבה העיקרית לשריפה אינה ידועה. | main, chief | primary school; primary goal | academic | 1
+principle | n | עיקרון | He refused to lie on principle. | הוא סירב לשקר מתוך עיקרון. | rule, belief | in principle; basic principle | academic | 1
+priority | n | עדיפות | Safety is our top priority. | בטיחות היא העדיפות העליונה שלנו. | first concern, preference | top priority; give priority to | general | 2
+procedure | n | הליך, נוהל | Follow the correct procedure in an emergency. | פעלו לפי הנוהל הנכון במקרה חירום. | process, method | standard procedure; medical procedure | general | 2
+proceed | v | להמשיך | Please proceed to the next question. | אנא המשיכו לשאלה הבאה. | continue, go on | proceed with; proceed to | general | 2
+profession | n | מקצוע | Teaching is a demanding profession. | הוראה היא מקצוע תובעני. | occupation, career | medical profession; by profession | society | 2
+prohibit | v | לאסור | Smoking is prohibited in all public buildings. | עישון אסור בכל מבני הציבור. | ban, forbid | strictly prohibit; prohibit from | law | 2
+prominent | adj | בולט, ידוע | She is a prominent scientist. | היא מדענית בולטת. | important, famous | prominent role; prominent figure | general | 2
+promote | v | לקדם | The campaign promotes healthy eating. | הקמפיין מקדם תזונה בריאה. | encourage, advertise | promote health; be promoted to | general | 1
+proportion | n | שיעור, יחס | A large proportion of students work part-time. | שיעור גדול מהסטודנטים עובדים במשרה חלקית. | share, percentage | in proportion to; large proportion | academic | 2
+propose | v | להציע | She proposed a new solution to the problem. | היא הציעה פתרון חדש לבעיה. | suggest, put forward | propose a plan; propose that | academic | 1
+prospect | n | סיכוי, אפשרות | The prospects for the economy are good. | הסיכויים של הכלכלה טובים. | chance, possibility | job prospects; prospect of | general | 2
+pursue | v | לרדוף אחר; לעסוק | She wants to pursue a career in medicine. | היא רוצה לעסוק בקריירה ברפואה. | follow, chase | pursue a goal; pursue a career | general | 2
+qualify | v | להיות זכאי; להכשיר | You must be eighteen to qualify for a licence. | עליך להיות בן שמונה-עשרה כדי להיות זכאי לרישיון. | be eligible, be entitled | qualify for; qualify as | education | 2
+radical | adj | קיצוני, יסודי | The company made radical changes. | החברה ביצעה שינויים יסודיים. | extreme, fundamental | radical change; radical ideas | general | 2
+range | n | טווח, מגוון | The shop sells a wide range of products. | החנות מוכרת מגוון רחב של מוצרים. | variety, scope | wide range; range from | general | 1
+rational | adj | רציונלי, הגיוני | We need to make a rational decision. | אנחנו צריכים לקבל החלטה רציונלית. | logical, reasonable | rational choice; rational explanation | academic | 2
+recover | v | להחלים; להשיב | It took him months to recover from the illness. | לקח לו חודשים להחלים מהמחלה. | heal, regain | recover from; fully recover | health | 1
+reflect | v | לשקף; להרהר | Her paintings reflect her love of nature. | הציורים שלה משקפים את אהבתה לטבע. | mirror, show | reflect on; reflect the fact | academic | 1
+reform | n | רפורמה | The government announced an education reform. | הממשלה הכריזה על רפורמה בחינוך. | change, improvement | economic reform; reform of | society | 2
+regard | v | לראות כ, להתייחס | Many regard him as the best player in the world. | רבים רואים בו את השחקן הטוב בעולם. | consider, view | regard as; with regard to | academic | 1
+regulate | v | להסדיר, לפקח | The government regulates the price of bread. | הממשלה מפקחת על מחיר הלחם. | control, manage | strictly regulate; regulate the market | law | 2
+reject | v | לדחות | The committee rejected his proposal. | הוועדה דחתה את הצעתו. | refuse, turn down | reject an offer; firmly reject | general | 1
+relevant | adj | רלוונטי | Please include only relevant information. | אנא כלול רק מידע רלוונטי. | related, applicable | relevant to; highly relevant | academic | 1
+reluctant | adj | לא ששׂ, מהסס | He was reluctant to admit his mistake. | הוא לא ששׂ להודות בטעותו. | unwilling, hesitant | reluctant to; reluctant agreement | general | 2
+remarkable | adj | יוצא דופן, מרשים | She made a remarkable recovery. | היא החלימה באופן יוצא דופן. | extraordinary, amazing | remarkable achievement; truly remarkable | general | 2
+remote | adj | מרוחק | They live in a remote village in the mountains. | הם גרים בכפר מרוחק בהרים. | distant, isolated | remote area; remote control | general | 2
+represent | v | לייצג | She represents her country at the Olympics. | היא מייצגת את ארצה באולימפיאדה. | stand for, symbolize | represent the interests; represent a threat | general | 1
+reputation | n | מוניטין, שם | The restaurant has an excellent reputation. | למסעדה יש מוניטין מצוין. | name, status | good reputation; reputation for | general | 2
+resist | v | להתנגד, לעמוד בפני | I couldn't resist eating another piece of cake. | לא יכולתי לעמוד בפיתוי לאכול עוד חתיכת עוגה. | oppose, withstand | resist temptation; resist change | general | 2
+resolve | v | ליישב, לפתור | The two sides resolved their differences. | שני הצדדים יישבו את חילוקי הדעות ביניהם. | settle, solve | resolve a conflict; resolve to | general | 2
+resource | n | משאב | Water is a precious resource. | מים הם משאב יקר ערך. | supply, asset | natural resources; human resources | environment | 1
+restore | v | לשקם, להחזיר | The old castle has been restored. | הטירה העתיקה שוקמה. | repair, renew | restore order; fully restored | general | 2
+restrict | v | להגביל | The new law restricts the sale of alcohol. | החוק החדש מגביל את מכירת האלכוהול. | limit, control | restrict access; strictly restricted | law | 2
+retain | v | לשמור, לשמר | The soil retains water well. | האדמה שומרת היטב על מים. | keep, hold | retain information; retain control | academic | 2
+retire | v | לפרוש (לגמלאות) | My father retired at the age of sixty-five. | אבי פרש לגמלאות בגיל שישים וחמש. | stop working | retire from; early retirement | society | 2
+reverse | v | להפוך, לבטל | The court reversed the earlier decision. | בית המשפט ביטל את ההחלטה הקודמת. | undo, invert | reverse a decision; in reverse | general | 2
+revise | v | לשנות, לחזור על | The author revised the book for the new edition. | המחבר שינה את הספר למהדורה החדשה. | change, review | revise a plan; revise for an exam | education | 2
+revolution | n | מהפכה | The internet caused a revolution in communication. | האינטרנט חולל מהפכה בתקשורת. | upheaval, transformation | industrial revolution; technological revolution | history | 2
+rigid | adj | נוקשה | The rules are too rigid. | הכללים נוקשים מדי לכל המקרים. | strict, inflexible | rigid rules; rigid structure | general | 2
+sacrifice | n | הקרבה, ויתור | Parents make many sacrifices for their children. | הורים מקריבים הרבה למען ילדיהם. | loss, giving up | make sacrifices; personal sacrifice | general | 2
+sample | n | דגימה, מדגם | The doctor took a blood sample. | הרופא לקח דגימת דם. | specimen, example | blood sample; random sample | science | 2
+scale | n | קנה מידה, היקף | The disaster happened on a huge scale. | האסון התרחש בהיקף עצום. | size, extent | on a large scale; scale of | academic | 1
+scarce | adj | נדיר, מועט | Water is scarce in the desert. | המים מועטים במדבר. | rare, limited | scarce resources; become scarce | environment | 2
+scheme | n | תוכנית, מזימה | The government introduced a new housing scheme. | הממשלה הציגה תוכנית דיור חדשה. | plan, programme | pension scheme; scheme to | general | 2
+sector | n | מגזר | The public sector employs many people. | המגזר הציבורי מעסיק אנשים רבים. | area, branch | private sector; public sector | economics | 2
+secure | adj | בטוח, מאובטח | Keep your password in a secure place. | שמור את הסיסמה שלך במקום מאובטח. | safe, protected | secure job; feel secure | general | 2
+seek | v | לחפש, לבקש | Many people seek advice from friends. | אנשים רבים מבקשים עצה מחברים. | look for, search | seek help; seek to | general | 1
+sequence | n | רצף, סדר | The events happened in a strange sequence. | האירועים התרחשו ברצף מוזר. | order, series | in sequence; sequence of events | academic | 2
+severe | adj | חמור, קשה | The region suffered a severe drought. | האזור סבל מבצורת חמורה. | serious, harsh | severe weather; severe damage | general | 1
+shift | n | שינוי, מעבר; משמרת | There has been a shift in public opinion. | חל שינוי בדעת הקהל. | change, move | night shift; shift in | general | 2
+significant | adj | משמעותי | There was a significant improvement in her grades. | חל שיפור משמעותי בציוניה. | important, considerable | significant change; statistically significant | academic | 1
+sophisticated | adj | מתוחכם | The bank uses a sophisticated security system. | הבנק משתמש במערכת אבטחה מתוחכמת. | advanced, complex | sophisticated technology; highly sophisticated | technology | 2
+specific | adj | ספציפי, מסוים | Can you give a specific example? | תוכל לתת דוגמה ספציפית? | particular, precise | specific to; specific example | academic | 1
+stable | adj | יציב | The patient's condition is stable. | מצבו של המטופל יציב. | steady, secure | stable economy; remain stable | general | 2
+statistics | n | סטטיסטיקה, נתונים | Statistics show that crime is falling. | הנתונים מראים שהפשיעה יורדת. | figures, data | official statistics; according to statistics | academic | 2
+status | n | מעמד | Doctors enjoy high social status. | רופאים נהנים ממעמד חברתי גבוה. | position, rank | social status; legal status | society | 2
+strategy | n | אסטרטגיה | We need a new strategy to win. | אנחנו זקוקים לאסטרטגיה חדשה כדי לנצח. | plan, approach | develop a strategy; marketing strategy | general | 1
+strict | adj | קפדני, נוקשה | Her parents are very strict. | הוריה מאוד קפדנים ונוקשים איתה. | firm, severe | strict rules; strict diet | general | 2
+substance | n | חומר | The police found an illegal substance in the car. | המשטרה מצאה חומר אסור במכונית. | material, matter | chemical substance; harmful substance | science | 2
+substantial | adj | ניכר, משמעותי | The company made a substantial profit. | החברה הרוויחה רווח ניכר. | considerable, large | substantial amount; substantial evidence | academic | 2
+sufficient | adj | מספיק | There is sufficient evidence to prove his guilt. | יש מספיק ראיות להוכיח את אשמתו. | enough, adequate | sufficient time; sufficient evidence | academic | 2
+summarize | v | לסכם | Can you summarize the article in one sentence? | תוכל לסכם את המאמר במשפט אחד? | sum up, outline | summarize the main points; briefly summarize | academic | 2
+superior | adj | עדיף, עליון | This product is superior to the old one. | המוצר הזה עדיף על הישן. | better, higher | superior to; superior quality | general | 2
+surround | v | להקיף | The house is surrounded by trees. | הבית מוקף עצים. | encircle, enclose | surrounded by; surrounding area | general | 2
+survey | n | סקר | A recent survey showed that most people support the plan. | סקר שנערך לאחרונה הראה שרוב האנשים תומכים בתוכנית. | poll, study | conduct a survey; survey of | academic | 1
+suspect | v | לחשוד | The police suspect that he stole the car. | המשטרה חושדת שהוא גנב את המכונית. | doubt, believe | suspect that; suspected of | law | 2
+sustain | v | לקיים, לשמר | The land cannot sustain such a large population. | האדמה אינה יכולה לקיים אוכלוסייה גדולה כל כך. | maintain, support | sustain growth; sustain life | environment | 2
+symbol | n | סמל | The dove is a symbol of peace. | היונה היא סמל לשלום. | sign, emblem | symbol of; national symbol | culture | 2
+symptom | n | תסמין | Fever is a common symptom of flu. | חום הוא תסמין נפוץ של שפעת. | sign, indication | symptoms of; early symptoms | health | 2
+target | n | יעד, מטרה | The company reached its sales target. | החברה הגיעה ליעד המכירות שלה. | goal, aim | meet a target; target audience | general | 1
+temporary | adj | זמני | She found a temporary job for the summer. | היא מצאה עבודה זמנית לקיץ. | short-term, provisional | temporary job; temporary solution | general | 2
+tension | n | מתח | There is growing tension between the two groups. | יש מתח גובר בין שתי הקבוצות. | stress, strain | tension between; ease tension | society | 2
+territory | n | שטח, טריטוריה | The animals defend their territory. | בעלי החיים מגינים על הטריטוריה שלהם. | area, land | enemy territory; national territory | general | 2
+thorough | adj | יסודי | The police carried out a thorough search. | המשטרה ערכה חיפוש יסודי. | complete, careful | thorough investigation; thorough knowledge | general | 2
+transform | v | לשנות מן היסוד | The internet has transformed our lives. | האינטרנט שינה את חיינו מן היסוד. | change, convert | transform into; completely transform | general | 2
+transmit | v | להעביר, לשדר | Mosquitoes can transmit dangerous diseases to humans. | יתושים יכולים להעביר מחלות מסוכנות לבני אדם. | pass on, send | transmit disease; transmit information | science | 2
+trend | n | מגמה | There is a growing trend toward healthy eating. | יש מגמה גוברת של תזונה בריאה. | tendency, pattern | current trend; trend toward | academic | 1
+undergo | v | לעבור (תהליך) | The patient will undergo surgery tomorrow. | המטופל יעבור ניתוח מחר. | experience, go through | undergo surgery; undergo changes | health | 2
+undertake | v | לקחת על עצמו | The company undertook a major project. | החברה לקחה על עצמה פרויקט גדול. | take on, carry out | undertake research; undertake a task | academic | 2
+universal | adj | אוניברסלי, כללי | Music is a universal language. | מוזיקה היא שפה אוניברסלית. | general, worldwide | universal access; universal truth | general | 2
+urban | adj | עירוני | Urban areas are often more polluted. | אזורים עירוניים מזוהמים לעיתים קרובות יותר. | city, metropolitan | urban area; urban development | society | 2
+urgent | adj | דחוף | The patient needs urgent medical care. | המטופל זקוק לטיפול רפואי דחוף. | pressing, critical | urgent need; urgent action | general | 2
+vary | v | להשתנות, להיות שונה | Prices vary from shop to shop. | המחירים משתנים מחנות לחנות. | differ, change | vary from; vary widely | academic | 1
+vehicle | n | כלי רכב | The road is closed to all vehicles. | הכביש סגור לכל כלי הרכב. | car, transport | motor vehicle; electric vehicle | general | 2
+version | n | גרסה | The new version of the app is faster. | הגרסה החדשה של האפליקציה מהירה יותר. | edition, form | latest version; original version | technology | 2
+via | prep | דרך, באמצעות | We flew to London via Paris. | טסנו ללונדון דרך פריז. | through, by way of | via email; via the internet | general | 2
+visible | adj | נראה, גלוי | The mountain is visible from the city. | ההר נראה מהעיר. | seen, noticeable | clearly visible; visible to | general | 2
+vital | adj | חיוני | Water is vital for life. | מים חיוניים לקיום החיים. | essential, crucial | vital role; vital for | academic | 1
+voluntary | adj | התנדבותי, רצוני | Participation in the survey is voluntary. | ההשתתפות בסקר היא רצונית. | optional, unpaid | voluntary work; voluntary organization | society | 2
+vulnerable | adj | פגיע | Old people are more vulnerable to the flu. | אנשים מבוגרים פגיעים יותר לשפעת. | weak, exposed | vulnerable to; vulnerable groups | society | 2
+welfare | n | רווחה | The government is responsible for public welfare. | הממשלה אחראית לרווחת הציבור. | well-being, benefit | social welfare; animal welfare | society | 2
+whereas | conj | בעוד ש | Some people like summer, whereas others prefer winter. | יש אנשים שאוהבים קיץ, בעוד שאחרים מעדיפים חורף. | while, but | | academic | 1
+widespread | adj | נפוץ, נרחב | There is widespread support for the new law. | יש תמיכה נרחבת בחוק החדש. | common, extensive | widespread belief; widespread damage | academic | 2
+withdraw | v | למשוך; לסגת | He withdrew money from the bank. | הוא משך כסף מהבנק. | remove, retreat | withdraw from; withdraw money | general | 2
+witness | n | עד | The police are looking for witnesses to the accident. | המשטרה מחפשת עדים לתאונה. | observer, spectator | eye witness; witness to | law | 2

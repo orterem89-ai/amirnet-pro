@@ -1,0 +1,180 @@
+# Level 3 — Advanced (part B)
+# word | pos | hebrew | example | example_he | synonyms | collocations | topic | freq
+incidence | n | שכיחות | The incidence of the disease has fallen in recent years. | שכיחות המחלה ירדה בשנים האחרונות. | rate, frequency | high incidence; incidence of | health | 3
+inclined | adj | נוטה | I am inclined to agree with your opinion. | אני נוטה להסכים עם דעתך. | likely, disposed | inclined to; feel inclined | general | 2
+incompatible | adj | לא תואם, לא מתיישב | His lifestyle is incompatible with good health. | אורח חייו אינו מתיישב עם בריאות טובה. | inconsistent, conflicting | incompatible with; mutually incompatible | academic | 3
+indifferent | adj | אדיש | Most people seemed indifferent to the problem. | רוב האנשים נראו אדישים לבעיה. | uninterested, unconcerned | indifferent to; largely indifferent | psychology | 2
+indispensable | adj | הכרחי, חיוני | A good dictionary is indispensable for translators. | מילון טוב הוא הכרחי למתרגמים. | essential, vital | indispensable to; indispensable tool | academic | 3
+induce | v | לגרום, להשרות | The medicine may induce sleep. | התרופה עלולה לגרום לשינה עמוקה. | cause, bring about | induce sleep; stress-induced | health | 3
+infer | v | להסיק | From his tone, I inferred that he was angry. | מהטון שלו הסקתי שהוא כועס. | deduce, conclude | infer from; infer that | academic | 2
+infrastructure | n | תשתית | The country needs to invest in its infrastructure. | המדינה צריכה להשקיע בתשתית שלה. | foundation, facilities | transport infrastructure; invest in infrastructure | economics | 2
+inherent | adj | מובנה, טבוע | There are risks inherent in any investment. | יש סיכונים הטבועים בכל השקעה. | built-in, intrinsic | inherent in; inherent risk | academic | 3
+inhibit | v | לעכב, לבלום | The drug inhibits the growth of bacteria. | התרופה מעכבת את גדילת החיידקים. | restrain, prevent | inhibit growth; inhibit development | science | 3
+initiate | v | ליזום, להתחיל | The government initiated a programme of reforms. | הממשלה יזמה תוכנית של רפורמות. | start, launch | initiate a process; initiate contact | academic | 2
+innate | adj | מולד | Some researchers believe that language ability is innate. | יש חוקרים הסבורים שהיכולת הלשונית היא מולדת. | inborn, natural | innate ability; innate talent | psychology | 3
+integral | adj | אינטגרלי, חיוני | Music is an integral part of the culture. | המוזיקה היא חלק בלתי נפרד מהתרבות. | essential, fundamental | integral part; integral to | academic | 3
+integrity | n | יושרה; שלמות | He is a man of great integrity. | הוא אדם בעל יושרה רבה. | honesty, honour | personal integrity; structural integrity | society | 2
+intervene | v | להתערב | The teacher intervened to stop the fight. | המורה התערב כדי לעצור את הקטטה. | interfere, step in | intervene in; intervene to | general | 2
+intricate | adj | מסובך, מורכב | The carpet has an intricate pattern. | לשטיח יש דוגמה מורכבת ומסובכת. | complex, detailed | intricate design; intricate details | general | 3
+intrinsic | adj | פנימי, מהותי | The ring has little intrinsic value. | לטבעת יש ערך מהותי מועט. | inherent, essential | intrinsic value; intrinsic motivation | academic | 3
+intuition | n | אינטואיציה | She trusted her intuition and refused the offer. | היא סמכה על האינטואיציה שלה וסירבה להצעה. | instinct, feeling | rely on intuition; female intuition | psychology | 2
+invaluable | adj | יקר ערך מאוד | Your help has been invaluable to us. | העזרה שלך הייתה יקרת ערך עבורנו. | priceless, precious | invaluable experience; prove invaluable | general | 3
+irony | n | אירוניה | The irony is that he never learned to swim. | האירוניה היא שהוא מעולם לא למד לשחות. | paradox, incongruity | the irony is; bitter irony | culture | 3
+irrelevant | adj | לא רלוונטי | His age is irrelevant to the job. | גילו אינו רלוונטי לתפקיד הזה. | unrelated, beside the point | irrelevant to; largely irrelevant | academic | 2
+irreversible | adj | בלתי הפיך | The damage to the environment may be irreversible. | הנזק לסביבה עלול להיות בלתי הפיך. | permanent, unalterable | irreversible damage; irreversible change | environment | 3
+jeopardize | v | לסכן | Missing classes could jeopardize your future. | היעדרות משיעורים עלולה לסכן את עתידך. | endanger, threaten | jeopardize safety; jeopardize chances | general | 3
+lament | v | לקונן, להצטער | Many people lament the loss of traditional values. | אנשים רבים מצטערים על אובדן הערכים המסורתיים. | mourn, regret | lament the loss; lament that | culture | 3
+latent | adj | סמוי, רדום | The virus can remain latent for years. | הנגיף יכול להישאר רדום במשך שנים. | hidden, dormant | latent talent; latent period | science | 3
+legitimate | adj | לגיטימי, חוקי | She had a legitimate reason for being absent. | הייתה לה סיבה לגיטימית להיעדרות. | valid, lawful | legitimate concern; legitimate business | law | 2
+lenient | adj | מקל, סלחני | The judge was criticized for being too lenient. | השופט ספג ביקורת על כך שהיה מקל מדי. | tolerant, merciful | lenient sentence; lenient with | law | 3
+liable | adj | אחראי (משפטית); עלול | The company is liable for the damage. | החברה אחראית לנזק מבחינה משפטית. | responsible, likely | liable for; liable to | law | 3
+manipulate | v | לתמרן, להפעיל מניפולציה | Some advertisers manipulate people's emotions to sell products. | חלק מהמפרסמים מתמרנים את רגשות האנשים כדי למכור מוצרים. | control, exploit | manipulate data; easily manipulated | psychology | 2
+marginal | adj | שולי | The change had only a marginal effect. | לשינוי הייתה השפעה שולית בלבד. | small, minimal | marginal increase; marginal role | academic | 3
+mediate | v | לתווך | A neutral country agreed to mediate between the two sides. | מדינה ניטרלית הסכימה לתווך בין שני הצדדים. | negotiate, arbitrate | mediate between; mediate a dispute | society | 3
+meticulous | adj | קפדני, דקדקני | She keeps meticulous records of her expenses. | היא מנהלת רישום קפדני של הוצאותיה. | careful, precise | meticulous attention; meticulous planning | general | 3
+mitigate | v | למתן, להקל | Planting trees can mitigate the effects of heat. | נטיעת עצים יכולה למתן את השפעות החום. | reduce, lessen | mitigate risk; mitigate the impact | environment | 3
+mobilize | v | לגייס | The union mobilized thousands of workers. | האיגוד גייס אלפי עובדים. | gather, organize | mobilize support; mobilize resources | society | 3
+momentum | n | תנופה | The campaign is gaining momentum. | הקמפיין צובר תנופה. | impetus, drive | gain momentum; lose momentum | general | 2
+monopoly | n | מונופול | The company has a monopoly on the market. | לחברה יש מונופול בשוק. | control, domination | have a monopoly; state monopoly | economics | 3
+mundane | adj | יומיומי, שגרתי | He was tired of his mundane job. | הוא נמאס לו מעבודתו השגרתית. | ordinary, dull | mundane tasks; mundane life | general | 3
+negligible | adj | זניח | The difference in price is negligible. | ההבדל במחיר זניח לגמרי. | insignificant, tiny | negligible effect; negligible amount | academic | 3
+nonetheless | adv | אף על פי כן | The task was hard; nonetheless, they finished on time. | המשימה הייתה קשה; אף על פי כן, הם סיימו בזמן. | nevertheless, still | | academic | 2
+norm | n | נורמה | Working from home has become the norm. | עבודה מהבית הפכה לנורמה. | standard, rule | social norms; the norm | society | 2
+notable | adj | ראוי לציון | The city has several notable buildings. | בעיר יש כמה בניינים ראויים לציון. | remarkable, significant | notable exception; notable for | general | 2
+notorious | adj | ידוע לשמצה | The area is notorious for crime. | האזור ידוע לשמצה בפשיעה. | infamous, disreputable | notorious for; notorious criminal | society | 3
+novel | adj | חדשני, חדש | The scientists proposed a novel approach. | המדענים הציעו גישה חדשנית. | new, original | novel idea; novel approach | academic | 3
+nurture | v | לטפח | Parents nurture their children's talents. | הורים מטפחים את כישרונות ילדיהם. | foster, develop | nurture talent; nature and nurture | education | 3
+obscure | adj | לא ידוע, לא ברור | The origin of the word is obscure. | מקור המילה אינו ידוע. | unclear, unknown | obscure reason; remain obscure | academic | 3
+obsolete | adj | מיושן, שאבד עליו הכלח | Typewriters became obsolete when computers appeared. | מכונות כתיבה התיישנו כשהופיעו המחשבים. | outdated, old-fashioned | become obsolete; obsolete technology | technology | 3
+obstacle | n | מכשול | Lack of money is the main obstacle. | מחסור בכסף הוא המכשול העיקרי בדרך. | barrier, hindrance | overcome an obstacle; major obstacle | general | 2
+offset | v | לקזז, לאזן | Higher prices were offset by higher wages. | המחירים הגבוהים קוזזו על ידי שכר גבוה יותר. | balance, compensate for | offset the cost; offset losses | economics | 3
+ominous | adj | מבשר רעות | There was an ominous silence in the room. | הייתה שתיקה מבשרת רעות בחדר. | threatening, menacing | ominous sign; ominous silence | general | 3
+optimal | adj | מיטבי, אופטימלי | The optimal temperature for the plant is 25 degrees. | הטמפרטורה המיטבית לצמח היא 25 מעלות. | best, ideal | optimal conditions; optimal performance | science | 3
+outweigh | v | לעלות על (בחשיבות) | The benefits outweigh the risks. | היתרונות עולים על הסיכונים בהרבה. | exceed, override | far outweigh; outweigh the costs | academic | 2
+overwhelming | adj | מכריע, עצום | The plan received overwhelming support. | התוכנית קיבלה תמיכה מכרעת. | huge, enormous | overwhelming majority; overwhelming evidence | general | 2
+paradox | n | פרדוקס | It is a paradox that the richest country has so many poor people. | זה פרדוקס שלמדינה העשירה ביותר יש כל כך הרבה עניים. | contradiction, puzzle | apparent paradox; the paradox of | academic | 3
+paramount | adj | עליון, ראשון במעלה | Safety is of paramount importance. | הבטיחות היא בעלת חשיבות עליונה. | supreme, chief | of paramount importance; paramount concern | academic | 3
+partial | adj | חלקי | The project was only a partial success. | הפרויקט היה הצלחה חלקית בלבד. | incomplete, limited | partial success; partial solution | general | 2
+perpetual | adj | נצחי, מתמיד | They live in perpetual fear of attack. | הם חיים בפחד מתמיד מהתקפה. | constant, endless | perpetual motion; perpetual state | general | 3
+persist | v | להתמיד, להימשך | If the symptoms persist, see a doctor. | אם התסמינים נמשכים, פנה לרופא. | continue, last | persist in; problems persist | general | 2
+pertinent | adj | רלוונטי, נוגע לעניין | She asked several pertinent questions. | היא שאלה כמה שאלות הנוגעות לעניין. | relevant, applicable | pertinent to; pertinent question | academic | 3
+pervasive | adj | נפוץ, חודר לכל מקום | The influence of television is pervasive. | השפעת הטלוויזיה חודרת לכל מקום. | widespread, extensive | pervasive influence; increasingly pervasive | academic | 3
+plausible | adj | סביר, מתקבל על הדעת | Her explanation for the delay sounds plausible. | ההסבר שלה לעיכוב נשמע סביר. | believable, credible | plausible explanation; seem plausible | academic | 2
+pragmatic | adj | מעשי, פרגמטי | We need a pragmatic solution. | אנחנו זקוקים לפתרון מעשי ופרגמטי. | practical, realistic | pragmatic approach; pragmatic solution | general | 3
+precede | v | לבוא לפני, לקדום | A short speech preceded the dinner. | נאום קצר קדם לארוחת הערב. | come before, lead | precede by; immediately precede | academic | 3
+precedent | n | תקדים | The decision set a dangerous precedent. | ההחלטה יצרה תקדים מסוכן. | example, model | set a precedent; without precedent | law | 3
+preliminary | adj | מקדים, ראשוני | Preliminary results suggest the drug is effective. | תוצאות ראשוניות מרמזות שהתרופה יעילה. | initial, early | preliminary results; preliminary stage | academic | 3
+prestige | n | יוקרה | The job carries a lot of prestige. | התפקיד נושא עמו יוקרה רבה. | status, reputation | social prestige; gain prestige | society | 3
+prevail | v | לגבור; לשרור | Justice will prevail in the end. | הצדק ינצח בסופו של דבר. | win, dominate | prevail over; prevailing view | general | 3
+profound | adj | עמוק, מעמיק | The book had a profound effect on me. | לספר הייתה השפעה עמוקה עליי. | deep, intense | profound impact; profound change | academic | 2
+prolong | v | להאריך | Exercise may prolong your life. | פעילות גופנית עשויה להאריך את חייך. | extend, lengthen | prolong life; prolonged period | health | 3
+proponent | n | תומך, מצדד | She is a leading proponent of renewable energy. | היא תומכת בולטת באנרגיה מתחדשת. | supporter, advocate | leading proponent; proponents of | academic | 3
+prosper | v | לשגשג | The town prospered after the railway was built. | העיירה שגשגה לאחר שנבנתה מסילת הברזל. | thrive, flourish | prosper from; economy prospers | economics | 3
+provoke | v | לעורר, להתגרות | The decision provoked anger among workers. | ההחלטה עוררה כעס בקרב העובדים. | cause, trigger | provoke a reaction; provoke anger | general | 2
+prudent | adj | נבון, זהיר | It would be prudent to save some money. | יהיה זה נבון לחסוך מעט כסף. | wise, careful | prudent approach; prudent to | economics | 3
+quantify | v | לכמת | It is difficult to quantify the damage. | קשה לכמת את הנזק. | measure, calculate | difficult to quantify; quantify the risk | academic | 3
+rationale | n | הרציונל, הנימוק | What is the rationale behind this decision? | מה הנימוק מאחורי ההחלטה הזו? | reason, justification | rationale for; rationale behind | academic | 3
+reciprocal | adj | הדדי | The two countries have a reciprocal agreement. | לשתי המדינות יש הסכם הדדי. | mutual, shared | reciprocal relationship; reciprocal arrangement | society | 3
+reconcile | v | ליישב, לפייס | It is hard to reconcile the two theories. | קשה ליישב בין שתי התיאוריות. | resolve, harmonize | reconcile with; reconcile differences | academic | 3
+redundant | adj | מיותר; מפוטר | Several words in the sentence are redundant. | כמה מילים במשפט מיותרות. | unnecessary, superfluous | made redundant; redundant information | general | 3
+refute | v | להפריך | The scientist refuted the claim with new data. | המדען הפריך את הטענה בנתונים חדשים. | disprove, rebut | refute a claim; refute an argument | academic | 3
+reinforce | v | לחזק | The new evidence reinforces our theory. | הראיות החדשות מחזקות את התיאוריה שלנו. | strengthen, support | reinforce the idea; reinforce behaviour | academic | 2
+relentless | adj | בלתי פוסק, עיקש | The relentless rain caused flooding. | הגשם הבלתי פוסק גרם להצפות. | constant, persistent | relentless pressure; relentless pursuit | general | 3
+relinquish | v | לוותר על | The king refused to relinquish power. | המלך סירב לוותר על השלטון. | give up, surrender | relinquish control; relinquish power | society | 3
+remedy | n | תרופה, פתרון | There is no simple remedy for unemployment. | אין תרופה פשוטה לאבטלה. | cure, solution | remedy for; legal remedy | general | 2
+render | v | להפוך ל; להעניק | The injury rendered him unable to walk. | הפציעה הפכה אותו לבלתי מסוגל ללכת. | make, cause to be | render useless; render assistance | academic | 3
+renowned | adj | נודע, מפורסם | The city is renowned for its architecture. | העיר נודעת באדריכלות שלה. | famous, celebrated | world renowned; renowned for | general | 2
+replicate | v | לשחזר | Other scientists failed to replicate the results. | מדענים אחרים לא הצליחו לשחזר את התוצאות. | reproduce, copy | replicate results; difficult to replicate | science | 3
+repress | v | לדכא | The government repressed all opposition. | הממשלה דיכאה כל אופוזיציה. | suppress, restrain | repress feelings; repress dissent | society | 3
+resent | v | לכעוס, להתרעם | She resented being treated like a child. | היא התרעמה על כך שהתייחסו אליה כאל ילדה. | dislike, be offended by | resent being; deeply resent | psychology | 3
+resilient | adj | חסין, בעל חוסן | Children are often more resilient than adults. | ילדים לעיתים קרובות בעלי חוסן רב יותר ממבוגרים. | tough, adaptable | resilient to; highly resilient | psychology | 3
+retaliate | v | להגיב בנקמה | The army retaliated with an air attack. | הצבא הגיב בהתקפה אווירית. | respond, strike back | retaliate against; threaten to retaliate | society | 3
+rhetoric | n | רטוריקה | The speech was full of empty rhetoric. | הנאום היה מלא רטוריקה ריקה. | oratory, language | political rhetoric; empty rhetoric | society | 3
+rigorous | adj | קפדני, מחמיר | The drug went through rigorous testing. | התרופה עברה בדיקות קפדניות. | strict, thorough | rigorous testing; rigorous standards | academic | 3
+rudimentary | adj | בסיסי, ראשוני | He has only a rudimentary knowledge of French. | יש לו ידע בסיסי בלבד בצרפתית. | basic, elementary | rudimentary knowledge; rudimentary form | academic | 3
+scrutinize | v | לבחון בקפידה | The committee will scrutinize the proposal. | הוועדה תבחן את ההצעה בקפידה. | examine, inspect | carefully scrutinize; scrutinize the data | academic | 3
+segregate | v | להפריד | In the past, the schools were segregated by race. | בעבר, בתי הספר הופרדו על פי גזע. | separate, isolate | segregate from; racially segregated | society | 3
+skeptical | adj | ספקן | Many scientists are skeptical about the claim. | מדענים רבים ספקנים לגבי הטענה. | doubtful, unconvinced | skeptical of; remain skeptical | academic | 2
+solely | adv | אך ורק | The decision was made solely by the manager. | ההחלטה התקבלה אך ורק על ידי המנהל. | only, exclusively | solely responsible; solely on | academic | 2
+speculate | v | לשער, להעלות השערות | Experts speculate that prices will fall. | מומחים משערים שהמחירים ירדו. | guess, theorize | speculate about; speculate that | academic | 2
+spontaneous | adj | ספונטני | The audience broke into spontaneous applause. | הקהל פרץ במחיאות כפיים ספונטניות. | unplanned, natural | spontaneous reaction; spontaneous decision | psychology | 3
+stagnant | adj | עומד, קופא על שמריו | The economy has been stagnant for years. | הכלכלה קופאת על שמריה כבר שנים. | static, inactive | stagnant economy; stagnant water | economics | 3
+stimulate | v | לעורר, להמריץ | The government wants to stimulate economic growth. | הממשלה רוצה לעורר צמיחה כלכלית. | encourage, boost | stimulate growth; stimulate interest | economics | 2
+stringent | adj | מחמיר, נוקשה | The country has stringent rules on pollution. | למדינה יש כללים מחמירים בנושא זיהום. | strict, rigorous | stringent rules; stringent controls | law | 3
+subsequent | adj | שלאחר מכן, עוקב | Subsequent research confirmed the findings. | מחקרים שלאחר מכן אישרו את הממצאים. | later, following | subsequent years; subsequent to | academic | 2
+subsidy | n | סובסידיה, סבסוד | Many farmers depend on a government subsidy. | חקלאים רבים תלויים בסבסוד ממשלתי. | grant, financial aid | government subsidy; farm subsidies | economics | 3
+subtle | adj | עדין, מעודן | There is a subtle difference between the two words. | יש הבדל עדין בין שתי המילים. | slight, delicate | subtle difference; subtle change | general | 2
+supplement | n | תוסף, השלמה | She takes vitamin supplements every day. | היא נוטלת תוספי ויטמינים בכל יום. | addition, extra | dietary supplement; supplement to | health | 2
+suppress | v | לדכא, להדחיק | She tried to suppress a smile. | היא ניסתה לדכא חיוך. | restrain, hold back | suppress emotions; suppress information | psychology | 2
+surpass | v | לעלות על | The results surpassed all expectations. | התוצאות עלו על כל הציפיות. | exceed, outdo | surpass expectations; surpass a record | general | 3
+susceptible | adj | רגיש, פגיע | Young children are susceptible to infections. | ילדים צעירים רגישים לזיהומים. | vulnerable, prone | susceptible to; highly susceptible | health | 3
+tangible | adj | מוחשי | There is no tangible evidence of a crime. | אין ראיה מוחשית לפשע. | concrete, real | tangible benefits; tangible results | academic | 3
+tedious | adj | מייגע, משעמם | Filling in forms is a tedious task. | מילוי טפסים הוא משימה מייגעת. | boring, tiresome | tedious work; tedious process | general | 3
+tentative | adj | טנטטיבי, זמני, מהוסס | We made tentative plans to meet next week. | קבענו תוכניות טנטטיביות להיפגש בשבוע הבא. | provisional, uncertain | tentative agreement; tentative conclusion | academic | 3
+terminate | v | לסיים, להפסיק | The contract was terminated after a year. | החוזה הופסק לאחר שנה. | end, cancel | terminate a contract; terminate employment | law | 3
+threshold | n | סף | The noise was above the threshold of pain. | הרעש היה מעל לסף הכאב. | limit, level | pain threshold; above the threshold | science | 3
+tolerate | v | לסבול, להשלים עם | The teacher will not tolerate bad behaviour. | המורה לא תסבול התנהגות רעה. | accept, put up with | tolerate pain; refuse to tolerate | general | 2
+trait | n | תכונה | Honesty is her best trait. | כנות היא התכונה הטובה ביותר שלה. | characteristic, quality | personality trait; genetic trait | psychology | 2
+transparent | adj | שקוף | The government promised a transparent process. | הממשלה הבטיחה תהליך שקוף. | clear, open | transparent process; completely transparent | society | 2
+trigger | v | לעורר, להפעיל | The news triggered a fall in share prices. | החדשות עוררו ירידה במחירי המניות. | cause, provoke | trigger a reaction; trigger an alarm | general | 2
+trivial | adj | זניח, של מה בכך | They argued about a trivial matter. | הם התווכחו על עניין של מה בכך. | unimportant, minor | trivial matter; far from trivial | general | 3
+turbulent | adj | סוער | The country went through a turbulent period. | המדינה עברה תקופה סוערת. | stormy, unstable | turbulent times; turbulent history | history | 3
+ubiquitous | adj | נמצא בכל מקום | Smartphones have become ubiquitous in modern life. | טלפונים חכמים הפכו לנוכחים בכל מקום בחיים המודרניים. | everywhere, pervasive | become ubiquitous; ubiquitous presence | technology | 3
+unanimous | adj | פה אחד | The committee's decision was unanimous. | ההחלטה של הוועדה התקבלה פה אחד בלי מתנגדים. | united, in agreement | unanimous decision; unanimous support | society | 3
+undermine | v | לערער, לחתור תחת | Constant criticism can undermine a person's confidence. | ביקורת מתמדת יכולה לערער את ביטחונו של אדם. | weaken, sabotage | undermine confidence; undermine efforts | academic | 2
+unprecedented | adj | חסר תקדים | The country is facing unprecedented challenges. | המדינה ניצבת בפני אתגרים חסרי תקדים. | unparalleled, new | unprecedented scale; unprecedented levels | academic | 2
+uphold | v | לקיים, לשמור על | The court decided to uphold the earlier ruling. | בית המשפט החליט לקיים את פסק הדין הקודם. | maintain, support | uphold the law; uphold a decision | law | 3
+utilize | v | לנצל, להשתמש | We must utilize all available resources. | עלינו לנצל את כל המשאבים הזמינים. | use, employ | utilize resources; fully utilize | academic | 3
+vague | adj | מעורפל | His answer was very vague. | התשובה שלו הייתה מעורפלת מאוד. | unclear, imprecise | vague idea; vague answer | general | 2
+valid | adj | תקף | Your passport is valid for ten years. | הדרכון שלך תקף לעשר שנים. | legitimate, sound | valid argument; valid until | academic | 2
+verify | v | לאמת | Please verify your email address. | אנא אמת את כתובת הדוא"ל שלך. | confirm, check | verify the information; independently verify | academic | 2
+viable | adj | בר-קיימא, ישים | Solar power is now a viable alternative. | אנרגיית השמש היא כיום חלופה ישימה. | feasible, workable | viable option; economically viable | academic | 3
+vigorous | adj | נמרץ | Vigorous exercise strengthens the heart. | פעילות גופנית נמרצת מחזקת את הלב. | energetic, intense | vigorous exercise; vigorous debate | health | 3
+volatile | adj | הפכפך, לא יציב | The stock market is very volatile. | שוק המניות מאוד הפכפך ולא יציב. | unstable, unpredictable | volatile market; volatile situation | economics | 3
+warrant | v | להצדיק | The situation warrants immediate action. | המצב מצדיק פעולה מיידית. | justify, deserve | warrant attention; warrant further study | academic | 3
+yield | v | להניב; להיכנע | The investment yielded high returns. | ההשקעה הניבה תשואות גבוהות. | produce, give way | yield results; yield to pressure | economics | 2
+zeal | n | להט, קנאות | He worked with great zeal. | הוא עבד בלהט רב ובהתלהבות. | enthusiasm, passion | religious zeal; with zeal | general | 3
+alleviation | n | הקלה | The project focuses on the alleviation of poverty. | הפרויקט מתמקד בהקלה על העוני. | relief, easing | poverty alleviation; alleviation of | society | 3
+amplify | v | להגביר, להעצים | The speaker amplified his voice with a microphone. | הדובר הגביר את קולו באמצעות מיקרופון. | increase, intensify | amplify sound; amplify the effect | science | 3
+assert | v | לטעון בתוקף | She asserted that she was innocent. | היא טענה בתוקף שהיא חפה מפשע. | declare, claim | assert that; assert rights | academic | 2
+bolster | v | לחזק | The good news bolstered his confidence. | החדשות הטובות חיזקו את ביטחונו העצמי. | strengthen, support | bolster confidence; bolster the economy | general | 3
+circumvent | v | לעקוף | They found a way to circumvent the rules. | הם מצאו דרך לעקוף את הכללים. | avoid, bypass | circumvent the law; circumvent restrictions | law | 3
+compile | v | לקבץ, לחבר | Researchers compiled a list of rare species. | חוקרים חיברו רשימה של מינים נדירים. | collect, assemble | compile data; compile a report | academic | 3
+concur | v | להסכים | Most experts concur with this view. | רוב המומחים מסכימים עם השקפה זו. | agree, accord | concur with; fully concur | academic | 3
+consolidate | v | לגבש, לאחד | The company consolidated its position in the market. | החברה ביססה את מעמדה בשוק. | strengthen, combine | consolidate power; consolidate position | economics | 3
+deter | v | להרתיע | High fines deter people from parking illegally. | קנסות גבוהים מרתיעים אנשים מחניה לא חוקית. | discourage, prevent | deter crime; deter from | law | 3
+diligent | adj | חרוץ, שקדן | She is a diligent student who never misses a class. | היא סטודנטית שקדנית שאף פעם לא מחמיצה שיעור. | hard-working, careful | diligent worker; diligent research | education | 3
+disclose | v | לחשוף, לגלות | The company refused to disclose its profits. | החברה סירבה לחשוף את רווחיה. | reveal, make known | disclose information; publicly disclose | general | 3
+discourse | n | שיח | Social media has changed political discourse. | הרשתות החברתיות שינו את השיח הפוליטי. | discussion, debate | public discourse; political discourse | academic | 3
+dispute | n | מחלוקת, סכסוך | The two countries are in a dispute over the border. | שתי המדינות נמצאות בסכסוך על הגבול. | disagreement, conflict | in dispute; beyond dispute | society | 2
+divert | v | להסיט | Police diverted traffic away from the accident. | המשטרה הסיטה את התנועה הרחק מהתאונה. | redirect, turn aside | divert attention; divert funds | general | 3
+eradicate | v | למגר, לחסל | The goal is to eradicate the disease completely. | המטרה היא למגר את המחלה לחלוטין. | eliminate, wipe out | eradicate poverty; eradicate disease | health | 3
+escalate | v | להסלים | The conflict escalated into a full war. | הסכסוך הסלים למלחמה כוללת. | intensify, increase | escalate into; rapidly escalate | society | 3
+exacerbate | v | להחמיר | The drought exacerbated the food shortage. | הבצורת החמירה את המחסור במזון. | worsen, aggravate | exacerbate the problem; further exacerbate | academic | 3
+fabricate | v | לבדות, לזייף; לייצר | The journalist was accused of fabricating stories. | העיתונאי הואשם בבדיית סיפורים. | invent, falsify | fabricate evidence; fabricate data | general | 3
+fallacy | n | כשל, טעות רווחת | It is a fallacy that money brings happiness. | זו טעות רווחת שכסף מביא אושר. | misconception, error | common fallacy; logical fallacy | academic | 3
+heighten | v | להגביר, להעצים | The music heightened the tension in the film. | המוזיקה העצימה את המתח בסרט. | increase, intensify | heighten awareness; heighten tension | general | 3
+impair | v | לפגוע, להחליש | Lack of sleep can impair your judgment. | חוסר שינה יכול לפגוע בשיקול הדעת שלך. | damage, weaken | impair vision; impair performance | health | 3
+inception | n | התחלה, ראשית | The company has grown rapidly since its inception. | החברה גדלה במהירות מאז הקמתה. | beginning, start | since its inception; from inception | academic | 3
+incur | v | לספוג, להיגרר ל (הוצאה) | The company incurred heavy losses last year. | החברה ספגה הפסדים כבדים בשנה שעברה. | suffer, bring upon | incur costs; incur debt | economics | 3
+insatiable | adj | שאינו יודע שובע | He has an insatiable appetite for knowledge. | יש לו תיאבון שאינו יודע שובע לידע. | unquenchable, endless | insatiable appetite; insatiable demand | general | 3
+lucrative | adj | רווחי, משתלם | Oil is a lucrative business. | נפט הוא עסק רווחי ביותר. | profitable, rewarding | lucrative business; lucrative contract | economics | 3
+mandatory | adj | חובה | Wearing a seat belt is mandatory. | חגירת חגורת בטיחות היא חובה. | compulsory, required | mandatory for; mandatory training | law | 2
+obsess | v | להיות אובססיבי | He was obsessed with winning. | הוא היה אובססיבי לגבי הניצחון. | be fixated, preoccupy | obsessed with; obsess over | psychology | 3
+outbreak | n | התפרצות | There was an outbreak of flu at the school. | הייתה התפרצות של שפעת בבית הספר. | eruption, epidemic | outbreak of; disease outbreak | health | 2
+overt | adj | גלוי | There was no overt sign of trouble. | לא היה סימן גלוי לצרות. | open, obvious | overt hostility; overt racism | academic | 3
+plight | n | מצוקה | The film shows the plight of refugees. | הסרט מציג את מצוקת הפליטים. | predicament, hardship | plight of; desperate plight | society | 3
+ponder | v | להרהר, לשקול | She pondered the question for a long time. | היא הרהרה בשאלה זמן רב. | consider, reflect | ponder over; ponder the question | general | 3
+preclude | v | למנוע, לשלול | His injury precluded him from playing. | הפציעה שלו מנעה ממנו לשחק. | prevent, rule out | preclude the possibility; preclude from | academic | 3
+proliferate | v | להתרבות, להתפשט | Fast-food restaurants have proliferated in the city. | מסעדות מזון מהיר התרבו בעיר. | multiply, spread | rapidly proliferate | academic | 3
+rampant | adj | משתולל, מתפשט ללא שליטה | Corruption was rampant in the government. | השחיתות השתוללה בממשלה. | widespread, uncontrolled | rampant inflation; rampant corruption | society | 3
+salient | adj | בולט, עיקרי | Let me summarize the salient points. | הרשו לי לסכם את הנקודות העיקריות. | main, prominent | salient features; salient points | academic | 3
+scrutiny | n | בחינה קפדנית | The plan came under close scrutiny. | התוכנית עמדה לבחינה קפדנית. | examination, inspection | public scrutiny; under scrutiny | academic | 3
+sporadic | adj | ספורדי, מזדמן | There has been sporadic fighting in the area. | היו קרבות ספורדיים באזור. | occasional, irregular | sporadic attacks; sporadic outbreaks | general | 3
+substantiate | v | לבסס, להוכיח | He could not substantiate his claims. | הוא לא הצליח לבסס את טענותיו. | prove, support | substantiate a claim; fail to substantiate | academic | 3
+succumb | v | להיכנע | He finally succumbed to temptation. | לבסוף הוא נכנע לפיתוי. | give in, yield | succumb to; succumb to pressure | general | 3
+superficial | adj | שטחי | The damage to the car was only superficial. | הנזק למכונית היה שטחי בלבד. | shallow, surface | superficial knowledge; superficial wound | general | 3
+tangle | n | סבך | The wires were in a terrible tangle. | החוטים היו בסבך נורא ומבולגן. | knot, mess | in a tangle | general | 3
+tenacious | adj | עיקש | She is a tenacious defender of human rights. | היא מגינה עיקשת על זכויות האדם. | persistent, determined | tenacious grip; tenacious fighter | general | 3
+unravel | v | לפענח; להתפרק | Scientists are trying to unravel the mystery. | מדענים מנסים לפענח את התעלומה. | solve, untangle | unravel a mystery; begin to unravel | general | 3
+vindicate | v | להוכיח צדקתו של | The new evidence vindicated his theory. | הראיות החדשות הוכיחו את צדקת התיאוריה שלו. | justify, prove right | be vindicated; fully vindicated | academic | 3
